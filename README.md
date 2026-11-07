@@ -2,12 +2,24 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**148 PRs** across **82 repos** — 91 merged, 36 open, 21 closed-unmerged
+**160 PRs** across **85 repos** — 91 merged, 48 open, 21 closed-unmerged
 
-By type: bug 70, performance 28, test 15, feature 15, docs 7, ci-build 3, refactor 3, dead-code 3, security 2, other 1, deps 1
+By type: bug 70, performance 40, test 15, feature 15, docs 7, ci-build 3, refactor 3, dead-code 3, security 2, deps 1, other 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-11-07 | unicode-rs/unicode-segmentation | performance | open | [Add ASCII lookup table for word and sentence categories](https://github.com/unicode-rs/unicode-segmentation/pull/192) · [notes](prs/unicode-rs/unicode-segmentation/192/README.md) |
+| 2026-11-07 | levitsky/pyteomics | performance | open | [Use compiled regexes in parse() and Composition](https://github.com/levitsky/pyteomics/pull/230) · [notes](prs/levitsky/pyteomics/230/README.md) |
+| 2026-11-07 | ron-rs/ron | performance | open | [Write runs of plain ASCII at once when escaping strings](https://github.com/ron-rs/ron/pull/657) · [notes](prs/ron-rs/ron/657/README.md) |
+| 2026-11-07 | quickjs-ng/quickjs | performance | open | [Use memchr and memcmp in String.prototype.indexOf and includes](https://github.com/quickjs-ng/quickjs/pull/1897) · [notes](prs/quickjs-ng/quickjs/1897/README.md) |
+| 2026-11-07 | olekukonko/tablewriter | performance | open | [perf(twwidth): skip grapheme walk for printable ASCII](https://github.com/olekukonko/tablewriter/pull/356) · [notes](prs/olekukonko/tablewriter/356/README.md) |
+| 2026-11-07 | MIT-LCP/wfdb-python | performance | open | [Speed up decoding of annotation files in rdann](https://github.com/MIT-LCP/wfdb-python/pull/627) · [notes](prs/MIT-LCP/wfdb-python/627/README.md) |
+| 2026-11-07 | json5/json5 | performance | open | [perf: return plain strings directly in stringify](https://github.com/json5/json5/pull/420) · [notes](prs/json5/json5/420/README.md) |
+| 2026-11-07 | NaturalNode/natural | performance | open | [perf: avoid quadratic placeholder handling in SentenceTokenizer](https://github.com/NaturalNode/natural/pull/799) · [notes](prs/NaturalNode/natural/799/README.md) |
+| 2026-11-07 | craffel/pretty-midi | performance | open | [Avoid quadratic distance matrix in pitch class transition matrix](https://github.com/craffel/pretty-midi/pull/271) · [notes](prs/craffel/pretty-midi/271/README.md) |
+| 2026-11-07 | jqlang/jq | performance | open | [Implement join/1 for arrays in C](https://github.com/jqlang/jq/pull/3720) · [notes](prs/jqlang/jq/3720/README.md) |
+| 2026-11-07 | mitsuhiko/minijinja | performance | open | [Speed up the title filter and string concatenation](https://github.com/mitsuhiko/minijinja/pull/1016) · [notes](prs/mitsuhiko/minijinja/1016/README.md) |
+| 2026-11-07 | gin-gonic/gin | performance | open | [perf(logger): build default log line without fmt.Sprintf](https://github.com/gin-gonic/gin/pull/4925) · [notes](prs/gin-gonic/gin/4925/README.md) |
 | 2026-11-06 | unicode-rs/unicode-segmentation | performance | open | [Add an ASCII fast path to Graphemes::next](https://github.com/unicode-rs/unicode-segmentation/pull/191) · [notes](prs/unicode-rs/unicode-segmentation/191/README.md) |
 | 2026-11-06 | jedib0t/go-pretty | performance | open | [text: skip escape code parsing when only measuring or trimming](https://github.com/jedib0t/go-pretty/pull/448) · [notes](prs/jedib0t/go-pretty/448/README.md) |
 | 2026-11-06 | charmbracelet/bubbles | performance | open | [perf(viewport): cache line widths for soft wrapping](https://github.com/charmbracelet/bubbles/pull/1083) · [notes](prs/charmbracelet/bubbles/1083/README.md) |
