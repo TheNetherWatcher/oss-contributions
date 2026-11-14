@@ -3,9 +3,9 @@
 - **Repo:** LaurenzV/hayro (854★)
 - **PR:** https://github.com/LaurenzV/hayro/pull/1597
 - **Type:** security
-- **Status:** open
+- **Status:** closed-unmerged
 - **Opened:** 2026-10-22
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-07
 - **Issue:** LaurenzV/hayro#1550
 - **Diff:** +18 -0 in 4 files
 - **Languages:** Rust

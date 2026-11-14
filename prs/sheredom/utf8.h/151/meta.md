@@ -3,9 +3,9 @@
 - **Repo:** sheredom/utf8.h (2000★)
 - **PR:** https://github.com/sheredom/utf8.h/pull/151
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-01
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-09
 - **Issue:** -
 - **Diff:** +203 -23 in 2 files
 - **Languages:** C

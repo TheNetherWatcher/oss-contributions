@@ -11,4 +11,4 @@ Issue #1550, filed by someone else (germelcar). A 102-byte stream with a 65535x6
 The gray-scale plane stores one `u32` per cell, but only each axis was capped, not the product. The allocation happens before any gray-scale data is read, so strict mode does not help. The new bound keeps that plane no larger than the biggest 1-bit bitmap the decoder already allows (about 537 MB). Real grids are far below it: a 600 dpi page with 4x4 patterns has about 2 M cells. The PR measured the issue's stream. Before, peak RSS grew with grid area (75 MB at 4096x4096, extrapolating to about 19 GB at the full size). After, it is rejected with peak RSS of 4 MB, and lenient mode skips the region like other region errors. We offered alternatives in the PR (bound by region size, or a budget in `DecodeSettings`) if the maintainer prefers a tighter limit.
 
 ## Outcome
-Open. No reviews or comments yet.
+Closed without merge 2026-11-07.

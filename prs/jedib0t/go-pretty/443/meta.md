@@ -3,9 +3,9 @@
 - **Repo:** jedib0t/go-pretty (3554★)
 - **PR:** https://github.com/jedib0t/go-pretty/pull/443
 - **Type:** bug
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-10-30
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-12
 - **Issue:** jedib0t/go-pretty#441
 - **Diff:** +21 -2 in 2 files
 - **Languages:** Go

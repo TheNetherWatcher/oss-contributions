@@ -3,9 +3,9 @@
 - **Repo:** olekukonko/tablewriter (4823★)
 - **PR:** https://github.com/olekukonko/tablewriter/pull/356
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-07
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-07
 - **Issue:** -
 - **Diff:** +45 -0 in 2 files
 - **Languages:** Go

@@ -3,9 +3,9 @@
 - **Repo:** quickjs-ng/quickjs (4083★)
 - **PR:** https://github.com/quickjs-ng/quickjs/pull/1897
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-07
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-07
 - **Issue:** -
 - **Diff:** +36 -15 in 2 files
 - **Languages:** C,JavaScript

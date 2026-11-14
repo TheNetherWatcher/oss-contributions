@@ -3,9 +3,9 @@
 - **Repo:** jedib0t/go-pretty (3554★)
 - **PR:** https://github.com/jedib0t/go-pretty/pull/448
 - **Type:** performance
-- **Status:** open
+- **Status:** closed-unmerged
 - **Opened:** 2026-11-06
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-12
 - **Issue:** -
 - **Diff:** +95 -5 in 5 files
 - **Languages:** Go

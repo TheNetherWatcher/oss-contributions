@@ -3,9 +3,9 @@
 - **Repo:** mitsuhiko/minijinja (2818★)
 - **PR:** https://github.com/mitsuhiko/minijinja/pull/1016
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-07
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-07
 - **Issue:** -
 - **Diff:** +39 -4 in 5 files
 - **Languages:** Markdown,Rust,txt

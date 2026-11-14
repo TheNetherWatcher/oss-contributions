@@ -11,4 +11,4 @@ Self-sourced. We read `progress/units.go` and filed issue #441 ourselves with a 
 Both bugs have one root cause: unit selection ignored the sign and ignored the rounding done at print time. Comparing with the absolute value fixes negatives. Checking whether the value rounds to 1000.00 in the chosen unit, and moving up one unit if so, fixes the rollover. We added tests for 999999 and 999999999, for negatives, and for `math.MinInt64`, where float conversion avoids negating the integer. Coveralls reported 100% coverage and SonarQube's quality gate passed.
 
 ## Outcome
-Open. Only CI bots have commented so far.
+Merged 2026-11-12.

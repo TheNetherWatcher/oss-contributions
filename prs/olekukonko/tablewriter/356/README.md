@@ -1,5 +1,5 @@
 # perf(twwidth): skip grapheme walk for printable ASCII
-olekukonko/tablewriter · https://github.com/olekukonko/tablewriter/pull/356 · performance · open · opened 2026-11-07
+olekukonko/tablewriter · https://github.com/olekukonko/tablewriter/pull/356 · performance · merged · opened 2026-11-07
 
 ## What we did
 A recent change (#339) routed every width check through a grapheme-cluster walk, making plain-ASCII table cells ~1.8x slower than before. Strings made only of printable ASCII skip the grapheme walk and return their byte length; anything with tabs, control chars, newlines or non-ASCII still takes the full path. Truncation shares the code path. Test checks shortcut == full path in all four settings combinations.
@@ -14,4 +14,4 @@ For printable ASCII, display width equals byte length by definition, so the grap
 Short ASCII uncached 148 -> 16 ns, long ASCII 2117 -> 206 ns (faster than before #339 too); cache-miss case 319 -> 180 ns.
 
 ## Outcome
-Open, awaiting review.
+Merged 2026-11-07.

@@ -3,9 +3,9 @@
 - **Repo:** ron-rs/ron (4061★)
 - **PR:** https://github.com/ron-rs/ron/pull/657
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-07
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-08
 - **Issue:** -
 - **Diff:** +49 -2 in 3 files
 - **Languages:** Markdown,Rust

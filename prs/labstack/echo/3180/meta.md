@@ -3,9 +3,9 @@
 - **Repo:** labstack/echo (32790★)
 - **PR:** https://github.com/labstack/echo/pull/3180
 - **Type:** bug
-- **Status:** open
+- **Status:** closed-unmerged
 - **Opened:** 2026-10-16
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-12
 - **Issue:** labstack/echo#3179
 - **Diff:** +63 -5 in 3 files
 - **Languages:** Go

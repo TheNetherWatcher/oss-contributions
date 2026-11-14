@@ -17,4 +17,4 @@ A reviewer (atharvaSharma17) requested changes with two edge cases:
 We reworked it. `stripIPv6Zone` now uses `netip.ParseAddr` and only drops the zone from a genuine scoped IPv6 address, so malformed input still falls back to the direct IP. An untrusted direct peer is returned unchanged. We added regression cases for both. Four new `TestExtractIPFromXFFHeader` cases cover the zoned-peer fix and these two follow-ups. The all-trusted-zones case is also covered. The PR says `go test -race ./...` and `go vet` pass, and that the first two new cases fail on master.
 
 ## Outcome
-Still open. We pushed the fixes and asked the reviewer to look again on 2026-11-06. No maintainer merge decision is recorded yet.
+Closed without merge 2026-11-12.

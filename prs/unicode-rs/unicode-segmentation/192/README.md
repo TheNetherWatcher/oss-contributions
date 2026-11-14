@@ -1,5 +1,5 @@
 # Add ASCII lookup table for word and sentence categories
-unicode-rs/unicode-segmentation · https://github.com/unicode-rs/unicode-segmentation/pull/192 · performance · open · opened 2026-11-07
+unicode-rs/unicode-segmentation · https://github.com/unicode-rs/unicode-segmentation/pull/192 · performance · merged · opened 2026-11-07
 
 ## What we did
 word_category and sentence_category did a bucket lookup plus binary search for every char, including ASCII. scripts/unicode.py now emits a 128-entry ASCII lookup table for word and sentence categories, checked first; src/tables.rs regenerated (CI diff check still passes). Separate from #191 (graphemes).
@@ -14,4 +14,4 @@ The fix has to live in the generator because CI regenerates and diffs tables.rs;
 word_bounds bench: english 2.39x, source_code 2.35x, korean 1.2x, russian 1.15x, CJK unchanged; sentence bounds ~2.3x on english/source_code.
 
 ## Outcome
-Open, awaiting review.
+Merged 2026-11-10.

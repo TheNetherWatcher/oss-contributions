@@ -2,9 +2,9 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**162 PRs** across **87 repos** — 91 merged, 50 open, 21 closed-unmerged
+**164 PRs** across **89 repos** — 103 merged, 36 open, 25 closed-unmerged
 
-By type: bug 72, performance 40, test 15, feature 15, docs 7, ci-build 3, refactor 3, dead-code 3, security 2, deps 1, other 1
+By type: bug 72, performance 42, test 15, feature 15, docs 7, ci-build 3, refactor 3, dead-code 3, security 2, deps 1, other 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
@@ -12,20 +12,20 @@ By type: bug 72, performance 40, test 15, feature 15, docs 7, ci-build 3, refact
 | 2026-11-14 | jamesturk/jellyfish | bug | open | [Fix match_rating_codex keeping spaces and truncating non-ASCII names](https://github.com/jamesturk/jellyfish/pull/251) · [notes](prs/jamesturk/jellyfish/251/README.md) |
 | 2026-11-14 | Leaflet/Leaflet | performance | merged | [Defer layers control list rebuild while collapsed](https://github.com/Leaflet/Leaflet/pull/10585) · [notes](prs/Leaflet/Leaflet/10585/README.md) |
 | 2026-11-14 | nushell/nushell | performance | open | [Make `transpose` linear instead of quadratic](https://github.com/nushell/nushell/pull/19534) · [notes](prs/nushell/nushell/19534/README.md) |
-| 2026-11-07 | unicode-rs/unicode-segmentation | performance | open | [Add ASCII lookup table for word and sentence categories](https://github.com/unicode-rs/unicode-segmentation/pull/192) · [notes](prs/unicode-rs/unicode-segmentation/192/README.md) |
+| 2026-11-07 | unicode-rs/unicode-segmentation | performance | merged | [Add ASCII lookup table for word and sentence categories](https://github.com/unicode-rs/unicode-segmentation/pull/192) · [notes](prs/unicode-rs/unicode-segmentation/192/README.md) |
 | 2026-11-07 | levitsky/pyteomics | performance | open | [Use compiled regexes in parse() and Composition](https://github.com/levitsky/pyteomics/pull/230) · [notes](prs/levitsky/pyteomics/230/README.md) |
-| 2026-11-07 | ron-rs/ron | performance | open | [Write runs of plain ASCII at once when escaping strings](https://github.com/ron-rs/ron/pull/657) · [notes](prs/ron-rs/ron/657/README.md) |
-| 2026-11-07 | quickjs-ng/quickjs | performance | open | [Use memchr and memcmp in String.prototype.indexOf and includes](https://github.com/quickjs-ng/quickjs/pull/1897) · [notes](prs/quickjs-ng/quickjs/1897/README.md) |
-| 2026-11-07 | olekukonko/tablewriter | performance | open | [perf(twwidth): skip grapheme walk for printable ASCII](https://github.com/olekukonko/tablewriter/pull/356) · [notes](prs/olekukonko/tablewriter/356/README.md) |
-| 2026-11-07 | MIT-LCP/wfdb-python | performance | open | [Speed up decoding of annotation files in rdann](https://github.com/MIT-LCP/wfdb-python/pull/627) · [notes](prs/MIT-LCP/wfdb-python/627/README.md) |
+| 2026-11-07 | ron-rs/ron | performance | merged | [Write runs of plain ASCII at once when escaping strings](https://github.com/ron-rs/ron/pull/657) · [notes](prs/ron-rs/ron/657/README.md) |
+| 2026-11-07 | quickjs-ng/quickjs | performance | merged | [Use memchr and memcmp in String.prototype.indexOf and includes](https://github.com/quickjs-ng/quickjs/pull/1897) · [notes](prs/quickjs-ng/quickjs/1897/README.md) |
+| 2026-11-07 | olekukonko/tablewriter | performance | merged | [perf(twwidth): skip grapheme walk for printable ASCII](https://github.com/olekukonko/tablewriter/pull/356) · [notes](prs/olekukonko/tablewriter/356/README.md) |
+| 2026-11-07 | MIT-LCP/wfdb-python | performance | merged | [Speed up decoding of annotation files in rdann](https://github.com/MIT-LCP/wfdb-python/pull/627) · [notes](prs/MIT-LCP/wfdb-python/627/README.md) |
 | 2026-11-07 | json5/json5 | performance | open | [perf: return plain strings directly in stringify](https://github.com/json5/json5/pull/420) · [notes](prs/json5/json5/420/README.md) |
 | 2026-11-07 | NaturalNode/natural | performance | open | [perf: avoid quadratic placeholder handling in SentenceTokenizer](https://github.com/NaturalNode/natural/pull/799) · [notes](prs/NaturalNode/natural/799/README.md) |
-| 2026-11-07 | craffel/pretty-midi | performance | open | [Avoid quadratic distance matrix in pitch class transition matrix](https://github.com/craffel/pretty-midi/pull/271) · [notes](prs/craffel/pretty-midi/271/README.md) |
+| 2026-11-07 | craffel/pretty-midi | performance | merged | [Avoid quadratic distance matrix in pitch class transition matrix](https://github.com/craffel/pretty-midi/pull/271) · [notes](prs/craffel/pretty-midi/271/README.md) |
 | 2026-11-07 | jqlang/jq | performance | open | [Implement join/1 for arrays in C](https://github.com/jqlang/jq/pull/3720) · [notes](prs/jqlang/jq/3720/README.md) |
-| 2026-11-07 | mitsuhiko/minijinja | performance | open | [Speed up the title filter and string concatenation](https://github.com/mitsuhiko/minijinja/pull/1016) · [notes](prs/mitsuhiko/minijinja/1016/README.md) |
+| 2026-11-07 | mitsuhiko/minijinja | performance | merged | [Speed up the title filter and string concatenation](https://github.com/mitsuhiko/minijinja/pull/1016) · [notes](prs/mitsuhiko/minijinja/1016/README.md) |
 | 2026-11-07 | gin-gonic/gin | performance | open | [perf(logger): build default log line without fmt.Sprintf](https://github.com/gin-gonic/gin/pull/4925) · [notes](prs/gin-gonic/gin/4925/README.md) |
-| 2026-11-06 | unicode-rs/unicode-segmentation | performance | open | [Add an ASCII fast path to Graphemes::next](https://github.com/unicode-rs/unicode-segmentation/pull/191) · [notes](prs/unicode-rs/unicode-segmentation/191/README.md) |
-| 2026-11-06 | jedib0t/go-pretty | performance | open | [text: skip escape code parsing when only measuring or trimming](https://github.com/jedib0t/go-pretty/pull/448) · [notes](prs/jedib0t/go-pretty/448/README.md) |
+| 2026-11-06 | unicode-rs/unicode-segmentation | performance | merged | [Add an ASCII fast path to Graphemes::next](https://github.com/unicode-rs/unicode-segmentation/pull/191) · [notes](prs/unicode-rs/unicode-segmentation/191/README.md) |
+| 2026-11-06 | jedib0t/go-pretty | performance | closed-unmerged | [text: skip escape code parsing when only measuring or trimming](https://github.com/jedib0t/go-pretty/pull/448) · [notes](prs/jedib0t/go-pretty/448/README.md) |
 | 2026-11-06 | charmbracelet/bubbles | performance | open | [perf(viewport): cache line widths for soft wrapping](https://github.com/charmbracelet/bubbles/pull/1083) · [notes](prs/charmbracelet/bubbles/1083/README.md) |
 | 2026-11-06 | npm/node-semver | performance | open | [fix: parse each version once in sort and rsort](https://github.com/npm/node-semver/pull/948) · [notes](prs/npm/node-semver/948/README.md) |
 | 2026-11-06 | quickjs-ng/quickjs | performance | open | [Skip normalization of latin1 strings in localeCompare and normalize](https://github.com/quickjs-ng/quickjs/pull/1896) · [notes](prs/quickjs-ng/quickjs/1896/README.md) |
@@ -35,7 +35,7 @@ By type: bug 72, performance 40, test 15, feature 15, docs 7, ci-build 3, refact
 | 2026-11-04 | NaturalNode/natural | performance | open | [Speed up LevenshteinDistance and spellcheck corrections](https://github.com/NaturalNode/natural/pull/798) · [notes](prs/NaturalNode/natural/798/README.md) |
 | 2026-11-01 | craffel/pretty-midi | performance | merged | [Speed up remove_invalid_notes and pitch bends in synthesize](https://github.com/craffel/pretty-midi/pull/269) · [notes](prs/craffel/pretty-midi/269/README.md) |
 | 2026-11-01 | levitsky/pyteomics | performance | merged | [Speed up coverage_mask with str.find and a difference array](https://github.com/levitsky/pyteomics/pull/229) · [notes](prs/levitsky/pyteomics/229/README.md) |
-| 2026-11-01 | sheredom/utf8.h | performance | open | [Add ASCII fast paths to hot string functions](https://github.com/sheredom/utf8.h/pull/151) · [notes](prs/sheredom/utf8.h/151/README.md) |
+| 2026-11-01 | sheredom/utf8.h | performance | merged | [Add ASCII fast paths to hot string functions](https://github.com/sheredom/utf8.h/pull/151) · [notes](prs/sheredom/utf8.h/151/README.md) |
 | 2026-11-01 | MIT-LCP/wfdb-python | bug | merged | [Plot annotations outside the signal at zero](https://github.com/MIT-LCP/wfdb-python/pull/623) · [notes](prs/MIT-LCP/wfdb-python/623/README.md) |
 | 2026-11-01 | MIT-LCP/wfdb-python | bug | merged | [Select ann2rr intervals by time in the record](https://github.com/MIT-LCP/wfdb-python/pull/622) · [notes](prs/MIT-LCP/wfdb-python/622/README.md) |
 | 2026-11-01 | MIT-LCP/wfdb-python | performance | merged | [Read remote FLAC files with fewer requests](https://github.com/MIT-LCP/wfdb-python/pull/621) · [notes](prs/MIT-LCP/wfdb-python/621/README.md) |
@@ -63,18 +63,18 @@ By type: bug 72, performance 40, test 15, feature 15, docs 7, ci-build 3, refact
 | 2026-10-31 | microsoft/onnxruntime | performance | open | [[CPU] Speed up sub-byte DequantizeLinear (int4/uint4/int2/uint2)](https://github.com/microsoft/onnxruntime/pull/33784) · [notes](prs/microsoft/onnxruntime/33784/README.md) |
 | 2026-10-31 | pytorch/ao | performance | open | [[X86] Use VNNI kernels for DA8W4 linear on AVX512-VNNI CPUs without AMX (30-170x)](https://github.com/pytorch/ao/pull/5045) · [notes](prs/pytorch/ao/5045/README.md) |
 | 2026-10-31 | pyannote/pyannote-core | performance | open | [perf: sweep-line Timeline.co_iter and Timeline.segmentation (~26x faster DER on long files)](https://github.com/pyannote/pyannote-core/pull/116) · [notes](prs/pyannote/pyannote-core/116/README.md) |
-| 2026-10-30 | jedib0t/go-pretty | bug | open | [text: format pre-epoch timestamps in time transformers](https://github.com/jedib0t/go-pretty/pull/444) · [notes](prs/jedib0t/go-pretty/444/README.md) |
-| 2026-10-30 | jedib0t/go-pretty | bug | open | [progress: promote unit on rounding and handle negative values in FormatNumber](https://github.com/jedib0t/go-pretty/pull/443) · [notes](prs/jedib0t/go-pretty/443/README.md) |
+| 2026-10-30 | jedib0t/go-pretty | bug | closed-unmerged | [text: format pre-epoch timestamps in time transformers](https://github.com/jedib0t/go-pretty/pull/444) · [notes](prs/jedib0t/go-pretty/444/README.md) |
+| 2026-10-30 | jedib0t/go-pretty | bug | merged | [progress: promote unit on rounding and handle negative values in FormatNumber](https://github.com/jedib0t/go-pretty/pull/443) · [notes](prs/jedib0t/go-pretty/443/README.md) |
 | 2026-10-30 | tmewett/BrogueCE | bug | open | [Drop a freed captive's item where it is beckoned or teleported to](https://github.com/tmewett/BrogueCE/pull/969) · [notes](prs/tmewett/BrogueCE/969/README.md) |
 | 2026-10-30 | sympozium-ai/sympozium | bug | merged | [fix(web): address MCP servers in their own namespace](https://github.com/sympozium-ai/sympozium/pull/696) · [notes](prs/sympozium-ai/sympozium/696/README.md) |
 | 2026-10-30 | The-PR-Agent/pr-agent | refactor | merged | [refactor(providers): share the get_languages percentage helper](https://github.com/The-PR-Agent/pr-agent/pull/4521) · [notes](prs/The-PR-Agent/pr-agent/4521/README.md) |
 | 2026-10-30 | The-PR-Agent/pr-agent | bug | merged | [fix(providers): validate suggestion line ranges in Gerrit, Gitea and CodeCommit](https://github.com/The-PR-Agent/pr-agent/pull/4520) · [notes](prs/The-PR-Agent/pr-agent/4520/README.md) |
 | 2026-10-30 | zerobrewhq/zerobrew | performance | merged | [perf(zb_io): cache fontconfig's fc-cache output between installs](https://github.com/zerobrewhq/zerobrew/pull/491) · [notes](prs/zerobrewhq/zerobrew/491/README.md) |
 | 2026-10-24 | temporalio/sdk-typescript | security | closed-unmerged | [fix(core-bridge): bump rustls-webpki to 0.103.16 (RUSTSEC-2026-0382)](https://github.com/temporalio/sdk-typescript/pull/2581) · [notes](prs/temporalio/sdk-typescript/2581/README.md) |
-| 2026-10-24 | apache/camel-k | feature | open | [Fix #6912: Add Spring RabbitMQ KEDA scaler mapping](https://github.com/apache/camel-k/pull/6913) · [notes](prs/apache/camel-k/6913/README.md) |
+| 2026-10-24 | apache/camel-k | feature | merged | [Fix #6912: Add Spring RabbitMQ KEDA scaler mapping](https://github.com/apache/camel-k/pull/6913) · [notes](prs/apache/camel-k/6913/README.md) |
 | 2026-10-24 | commons-app/apps-android-commons | refactor | merged | [Reuse LocationPermissionsHelper for the location-off dialog in ContributionController](https://github.com/commons-app/apps-android-commons/pull/7160) · [notes](prs/commons-app/apps-android-commons/7160/README.md) |
 | 2026-10-24 | jaraco/inflect | bug | open | [Raise BadNumValueError from number_to_words for inf and nan](https://github.com/jaraco/inflect/pull/297) · [notes](prs/jaraco/inflect/297/README.md) |
-| 2026-10-22 | LaurenzV/hayro | security | open | [hayro-jbig2: Limit the number of cells in a halftone grid](https://github.com/LaurenzV/hayro/pull/1597) · [notes](prs/LaurenzV/hayro/1597/README.md) |
+| 2026-10-22 | LaurenzV/hayro | security | closed-unmerged | [hayro-jbig2: Limit the number of cells in a halftone grid](https://github.com/LaurenzV/hayro/pull/1597) · [notes](prs/LaurenzV/hayro/1597/README.md) |
 | 2026-10-22 | ron-rs/ron | bug | merged | [Serialise very large and very small floats in exponent notation](https://github.com/ron-rs/ron/pull/638) · [notes](prs/ron-rs/ron/638/README.md) |
 | 2026-10-22 | getting-things-gnome/gtg | bug | merged | [fix(browser): don't let backend infobars expand vertically](https://github.com/getting-things-gnome/gtg/pull/1389) · [notes](prs/getting-things-gnome/gtg/1389/README.md) |
 | 2026-10-22 | neoforged/NeoForge | bug | open | [[26.1] Fix mod list appearing empty when searching while scrolled](https://github.com/neoforged/NeoForge/pull/3686) · [notes](prs/neoforged/NeoForge/3686/README.md) |
@@ -99,7 +99,7 @@ By type: bug 72, performance 40, test 15, feature 15, docs 7, ci-build 3, refact
 | 2026-10-16 | opendataloader-project/opendataloader-pdf | bug | merged | [fix(markdown): write list labels without a duplicate marker](https://github.com/opendataloader-project/opendataloader-pdf/pull/805) · [notes](prs/opendataloader-project/opendataloader-pdf/805/README.md) |
 | 2026-10-16 | rtk-ai/rtk | bug | open | [fix(init): don't say Codex was not installed when the hook was not checked](https://github.com/rtk-ai/rtk/pull/4601) · [notes](prs/rtk-ai/rtk/4601/README.md) |
 | 2026-10-16 | mitsuhiko/minijinja | bug | merged | [fix(filters): don't indent blank CRLF lines in indent](https://github.com/mitsuhiko/minijinja/pull/972) · [notes](prs/mitsuhiko/minijinja/972/README.md) |
-| 2026-10-16 | labstack/echo | bug | open | [fix(ip): strip IPv6 zone before parsing IPs in ExtractIPFromXFFHeader](https://github.com/labstack/echo/pull/3180) · [notes](prs/labstack/echo/3180/README.md) |
+| 2026-10-16 | labstack/echo | bug | closed-unmerged | [fix(ip): strip IPv6 zone before parsing IPs in ExtractIPFromXFFHeader](https://github.com/labstack/echo/pull/3180) · [notes](prs/labstack/echo/3180/README.md) |
 | 2026-10-16 | ludo-technologies/pyscn | bug | merged | [fix(analyzer): exclude isolated modules from coupling averages](https://github.com/ludo-technologies/pyscn/pull/854) · [notes](prs/ludo-technologies/pyscn/854/README.md) |
 | 2026-10-16 | obi1kenobi/cargo-semver-checks | feature | merged | [add pub_static_became_const lint](https://github.com/obi1kenobi/cargo-semver-checks/pull/1761) · [notes](prs/obi1kenobi/cargo-semver-checks/1761/README.md) |
 | 2026-10-13 | floci-io/floci | bug | merged | [fix(ec2): reject reserved IPv4 ranges for VPC CIDR blocks](https://github.com/floci-io/floci/pull/5559) · [notes](prs/floci-io/floci/5559/README.md) |

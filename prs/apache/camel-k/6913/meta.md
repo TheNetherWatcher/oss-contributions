@@ -3,9 +3,9 @@
 - **Repo:** apache/camel-k (937★)
 - **PR:** https://github.com/apache/camel-k/pull/6913
 - **Type:** feature
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-10-24
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-13
 - **Issue:** apache/camel-k#6912
 - **Diff:** +418 -1 in 7 files
 - **Languages:** Go, YAML

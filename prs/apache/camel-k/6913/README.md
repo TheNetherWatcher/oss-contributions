@@ -17,4 +17,4 @@ We registered `spring-rabbitmq` because the plain `rabbitmq` component was remov
 We also held the PR until the keda workflow existed, then rebased onto the `Map(pathValue, params, props)` signature from #6893. The e2e test had not been run against a cluster locally. We relied on CI.
 
 ## Outcome
-Open and under review. squakez has left review comments, and we have addressed the e2e and namespace ones.
+Merged 2026-11-13.

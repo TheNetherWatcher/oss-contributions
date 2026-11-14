@@ -3,9 +3,9 @@
 - **Repo:** craffel/pretty-midi (1049★)
 - **PR:** https://github.com/craffel/pretty-midi/pull/271
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-07
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-08
 - **Issue:** -
 - **Diff:** +68 -6 in 2 files
 - **Languages:** Python

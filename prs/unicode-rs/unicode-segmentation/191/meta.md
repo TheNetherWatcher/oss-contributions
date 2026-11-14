@@ -3,9 +3,9 @@
 - **Repo:** unicode-rs/unicode-segmentation (684★)
 - **PR:** https://github.com/unicode-rs/unicode-segmentation/pull/191
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-06
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-07
 - **Issue:** -
 - **Diff:** +86 -0 in 2 files
 - **Languages:** Rust
