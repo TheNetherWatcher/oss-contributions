@@ -11,6 +11,7 @@ By type: bug 72, performance 40, test 15, feature 15, docs 7, ci-build 3, refact
 | 2026-11-14 | CrossGL/crosstl | bug | open | [Lower vector isnan and isinf component-wise in CUDA and HIP](https://github.com/CrossGL/crosstl/pull/4588) · [notes](prs/CrossGL/crosstl/4588/README.md) |
 | 2026-11-14 | jamesturk/jellyfish | bug | open | [Fix match_rating_codex keeping spaces and truncating non-ASCII names](https://github.com/jamesturk/jellyfish/pull/251) · [notes](prs/jamesturk/jellyfish/251/README.md) |
 | 2026-11-14 | Leaflet/Leaflet | performance | merged | [Defer layers control list rebuild while collapsed](https://github.com/Leaflet/Leaflet/pull/10585) · [notes](prs/Leaflet/Leaflet/10585/README.md) |
+| 2026-11-14 | nushell/nushell | performance | open | [Make `transpose` linear instead of quadratic](https://github.com/nushell/nushell/pull/19534) · [notes](prs/nushell/nushell/19534/README.md) |
 | 2026-11-07 | unicode-rs/unicode-segmentation | performance | open | [Add ASCII lookup table for word and sentence categories](https://github.com/unicode-rs/unicode-segmentation/pull/192) · [notes](prs/unicode-rs/unicode-segmentation/192/README.md) |
 | 2026-11-07 | levitsky/pyteomics | performance | open | [Use compiled regexes in parse() and Composition](https://github.com/levitsky/pyteomics/pull/230) · [notes](prs/levitsky/pyteomics/230/README.md) |
 | 2026-11-07 | ron-rs/ron | performance | open | [Write runs of plain ASCII at once when escaping strings](https://github.com/ron-rs/ron/pull/657) · [notes](prs/ron-rs/ron/657/README.md) |
