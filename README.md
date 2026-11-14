@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**160 PRs** across **85 repos** — 91 merged, 48 open, 21 closed-unmerged
+**161 PRs** across **86 repos** — 91 merged, 49 open, 21 closed-unmerged
 
-By type: bug 70, performance 40, test 15, feature 15, docs 7, ci-build 3, refactor 3, dead-code 3, security 2, deps 1, other 1
+By type: bug 71, performance 40, test 15, feature 15, docs 7, ci-build 3, refactor 3, dead-code 3, security 2, deps 1, other 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-11-14 | jamesturk/jellyfish | bug | open | [Fix match_rating_codex keeping spaces and truncating non-ASCII names](https://github.com/jamesturk/jellyfish/pull/251) · [notes](prs/jamesturk/jellyfish/251/README.md) |
 | 2026-11-07 | unicode-rs/unicode-segmentation | performance | open | [Add ASCII lookup table for word and sentence categories](https://github.com/unicode-rs/unicode-segmentation/pull/192) · [notes](prs/unicode-rs/unicode-segmentation/192/README.md) |
 | 2026-11-07 | levitsky/pyteomics | performance | open | [Use compiled regexes in parse() and Composition](https://github.com/levitsky/pyteomics/pull/230) · [notes](prs/levitsky/pyteomics/230/README.md) |
 | 2026-11-07 | ron-rs/ron | performance | open | [Write runs of plain ASCII at once when escaping strings](https://github.com/ron-rs/ron/pull/657) · [notes](prs/ron-rs/ron/657/README.md) |
