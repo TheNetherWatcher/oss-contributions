@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**165 PRs** across **90 repos** — 103 merged, 37 open, 25 closed-unmerged
+**166 PRs** across **91 repos** — 103 merged, 38 open, 25 closed-unmerged
 
-By type: bug 72, performance 43, test 15, feature 15, docs 7, ci-build 3, refactor 3, dead-code 3, security 2, deps 1, other 1
+By type: bug 72, performance 44, test 15, feature 15, docs 7, ci-build 3, refactor 3, dead-code 3, security 2, deps 1, other 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-11-15 | huggingface/candle | performance | open | [Filter negligible probabilities before sorting in top-p sampling](https://github.com/huggingface/candle/pull/4121) · [notes](prs/huggingface/candle/4121/README.md) |
 | 2026-11-15 | huggingface/datasets | performance | open | [Speed up numpy formatting of numeric columns](https://github.com/huggingface/datasets/pull/9049) · [notes](prs/huggingface/datasets/9049/README.md) |
 | 2026-11-14 | CrossGL/crosstl | bug | open | [Lower vector isnan and isinf component-wise in CUDA and HIP](https://github.com/CrossGL/crosstl/pull/4588) · [notes](prs/CrossGL/crosstl/4588/README.md) |
 | 2026-11-14 | jamesturk/jellyfish | bug | open | [Fix match_rating_codex keeping spaces and truncating non-ASCII names](https://github.com/jamesturk/jellyfish/pull/251) · [notes](prs/jamesturk/jellyfish/251/README.md) |
