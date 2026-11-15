@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**167 PRs** across **92 repos** — 103 merged, 39 open, 25 closed-unmerged
+**168 PRs** across **92 repos** — 103 merged, 40 open, 25 closed-unmerged
 
-By type: bug 72, performance 45, test 15, feature 15, docs 7, ci-build 3, refactor 3, dead-code 3, security 2, deps 1, other 1
+By type: bug 72, performance 46, test 15, feature 15, docs 7, ci-build 3, refactor 3, dead-code 3, security 2, deps 1, other 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-11-15 | huggingface/transformers | performance | open | [Skip added-token trie scan when no token can match](https://github.com/huggingface/transformers/pull/50781) · [notes](prs/huggingface/transformers/50781/README.md) |
 | 2026-11-15 | huggingface/transformers | performance | open | [Speed up StopStringCriteria init and fix its cache never hitting](https://github.com/huggingface/transformers/pull/50780) · [notes](prs/huggingface/transformers/50780/README.md) |
 | 2026-11-15 | huggingface/candle | performance | open | [Filter negligible probabilities before sorting in top-p sampling](https://github.com/huggingface/candle/pull/4121) · [notes](prs/huggingface/candle/4121/README.md) |
 | 2026-11-15 | huggingface/datasets | performance | open | [Speed up numpy formatting of numeric columns](https://github.com/huggingface/datasets/pull/9049) · [notes](prs/huggingface/datasets/9049/README.md) |
