@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**172 PRs** across **96 repos** — 103 merged, 44 open, 25 closed-unmerged
+**173 PRs** across **97 repos** — 103 merged, 45 open, 25 closed-unmerged
 
-By type: bug 73, performance 49, test 15, feature 15, docs 7, ci-build 3, refactor 3, dead-code 3, security 2, deps 1, other 1
+By type: bug 73, performance 50, test 15, feature 15, docs 7, ci-build 3, refactor 3, dead-code 3, security 2, deps 1, other 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-11-22 | craffel/pretty-midi | performance | open | [Store tick-to-time mapping per tempo segment instead of per tick](https://github.com/craffel/pretty-midi/pull/275) · [notes](prs/craffel/pretty-midi/275/README.md) |
 | 2026-11-22 | json5/json5 | performance | open | [perf: read plain string runs as one slice in parse](https://github.com/json5/json5/pull/425) · [notes](prs/json5/json5/425/README.md) |
 | 2026-11-22 | Keats/tera | performance | open | [perf: avoid materializing contiguous string slices](https://github.com/Keats/tera/pull/1067) · [notes](prs/Keats/tera/1067/README.md) |
 | 2026-11-22 | expr-lang/expr | performance | open | [perf(builtin): avoid quadratic string scans in uniq](https://github.com/expr-lang/expr/pull/1007) · [notes](prs/expr-lang/expr/1007/README.md) |
