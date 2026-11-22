@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**191 PRs** across **101 repos** — 111 merged, 55 open, 25 closed-unmerged
+**192 PRs** across **102 repos** — 111 merged, 56 open, 0 closed-unmerged
 
-By type: bug 84, performance 54, feature 17, test 15, docs 7, refactor 3, ci-build 3, dead-code 3, security 2, other 2, deps 1
+By type: bug 85, performance 54, feature 17, test 15, docs 7, ci-build 3, dead-code 3, refactor 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-11-22 | zoolutions/sidekiq-unique-jobs | bug | open | [fix(lock): score until_expired digests in seconds, not milliseconds](https://github.com/zoolutions/sidekiq-unique-jobs/pull/1041) · [notes](prs/zoolutions/sidekiq-unique-jobs/1041/README.md) |
 | 2026-11-22 | craffel/pretty-midi | performance | open | [Store tick-to-time mapping per tempo segment instead of per tick](https://github.com/craffel/pretty-midi/pull/275) · [notes](prs/craffel/pretty-midi/275/README.md) |
 | 2026-11-22 | json5/json5 | performance | open | [perf: read plain string runs as one slice in parse](https://github.com/json5/json5/pull/425) · [notes](prs/json5/json5/425/README.md) |
 | 2026-11-22 | Keats/tera | performance | open | [perf: avoid materializing contiguous string slices](https://github.com/Keats/tera/pull/1067) · [notes](prs/Keats/tera/1067/README.md) |
