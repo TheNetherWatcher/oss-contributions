@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**170 PRs** across **94 repos** — 103 merged, 42 open, 25 closed-unmerged
+**171 PRs** across **95 repos** — 103 merged, 43 open, 25 closed-unmerged
 
-By type: bug 73, performance 47, test 15, feature 15, docs 7, ci-build 3, refactor 3, dead-code 3, security 2, deps 1, other 1
+By type: bug 73, performance 48, test 15, feature 15, docs 7, ci-build 3, refactor 3, dead-code 3, security 2, deps 1, other 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-11-22 | Keats/tera | performance | open | [perf: avoid materializing contiguous string slices](https://github.com/Keats/tera/pull/1067) · [notes](prs/Keats/tera/1067/README.md) |
 | 2026-11-22 | expr-lang/expr | performance | open | [perf(builtin): avoid quadratic string scans in uniq](https://github.com/expr-lang/expr/pull/1007) · [notes](prs/expr-lang/expr/1007/README.md) |
 | 2026-11-18 | bitsandbytes-foundation/bitsandbytes | bug | open | [Fix CPU 4-bit dequantization for non-contiguous weight and absmax](https://github.com/bitsandbytes-foundation/bitsandbytes/pull/2149) · [notes](prs/bitsandbytes-foundation/bitsandbytes/2149/README.md) |
 | 2026-11-15 | huggingface/transformers | performance | open | [Skip added-token trie scan when no token can match](https://github.com/huggingface/transformers/pull/50781) · [notes](prs/huggingface/transformers/50781/README.md) |
