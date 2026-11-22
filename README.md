@@ -2,7 +2,7 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**173 PRs** across **97 repos** — 103 merged, 45 open, 25 closed-unmerged
+**173 PRs** across **95 repos** — 103 merged, 45 open, 25 closed-unmerged
 
 By type: bug 73, performance 50, test 15, feature 15, docs 7, ci-build 3, refactor 3, dead-code 3, security 2, deps 1, other 1
 
