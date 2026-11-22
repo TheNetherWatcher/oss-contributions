@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**193 PRs** across **103 repos** — 111 merged, 57 open, 0 closed-unmerged
+**194 PRs** across **104 repos** — 111 merged, 58 open, 0 closed-unmerged
 
-By type: bug 85, performance 54, feature 18, test 15, docs 7, ci-build 3, dead-code 3, refactor 3, other 2, security 2, deps 1
+By type: bug 85, performance 54, feature 19, test 15, docs 7, ci-build 3, dead-code 3, refactor 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-11-22 | sharkdp/fd | feature | open | [Add --ctime-within and --ctime-before options](https://github.com/sharkdp/fd/pull/2239) · [notes](prs/sharkdp/fd/2239/README.md) |
 | 2026-11-22 | prospector-dev/prospector | feature | open | [Support profiles in the `[tool.prospector]` table of pyproject.toml](https://github.com/prospector-dev/prospector/pull/866) · [notes](prs/prospector-dev/prospector/866/README.md) |
 | 2026-11-22 | zoolutions/sidekiq-unique-jobs | bug | open | [fix(lock): score until_expired digests in seconds, not milliseconds](https://github.com/zoolutions/sidekiq-unique-jobs/pull/1041) · [notes](prs/zoolutions/sidekiq-unique-jobs/1041/README.md) |
 | 2026-11-22 | craffel/pretty-midi | performance | open | [Store tick-to-time mapping per tempo segment instead of per tick](https://github.com/craffel/pretty-midi/pull/275) · [notes](prs/craffel/pretty-midi/275/README.md) |
