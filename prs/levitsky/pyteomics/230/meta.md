@@ -3,9 +3,9 @@
 - **Repo:** levitsky/pyteomics (164★)
 - **PR:** https://github.com/levitsky/pyteomics/pull/230
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-07
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-16
 - **Issue:** -
 - **Diff:** +30 -16 in 3 files
 - **Languages:** Python

@@ -3,9 +3,9 @@
 - **Repo:** nushell/nushell (41018★)
 - **PR:** https://github.com/nushell/nushell/pull/19534
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-14
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-17
 - **Issue:** #6979
 - **Diff:** +89 -26 in 2 files
 - **Languages:** Rust

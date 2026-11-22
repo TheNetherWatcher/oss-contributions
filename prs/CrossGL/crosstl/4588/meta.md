@@ -3,9 +3,9 @@
 - **Repo:** CrossGL/crosstl (2.2k★)
 - **PR:** https://github.com/CrossGL/crosstl/pull/4588
 - **Type:** bug
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-14
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-21
 - **Issue:** #4586
 - **Diff:** +239 -0 in 3 files
 - **Languages:** Python

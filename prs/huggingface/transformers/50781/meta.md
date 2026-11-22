@@ -3,9 +3,9 @@
 - **Repo:** huggingface/transformers (168993★)
 - **PR:** https://github.com/huggingface/transformers/pull/50781
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-15
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-18
 - **Issue:** -
 - **Diff:** +15 -0 in 2 files
 - **Languages:** Python

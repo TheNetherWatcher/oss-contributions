@@ -1,5 +1,5 @@
 # Use compiled regexes in parse() and Composition
-levitsky/pyteomics · https://github.com/levitsky/pyteomics/pull/230 · performance · open · opened 2026-11-07
+levitsky/pyteomics · https://github.com/levitsky/pyteomics/pull/230 · performance · merged · opened 2026-11-07
 
 ## What we did
 pyteomics stored its parser regexes as strings and re-looked them up per residue in parse() and Composition. Compile the patterns once at module level and skip the regex entirely for bare one-letter residues. Test added for rejection of unknown residues/modifications. Changelog left to the maintainer, per repo norm.
@@ -14,4 +14,4 @@ re's internal cache still costs a lookup and call per residue; precompiled patte
 calculate_mass(sequence) 2.2x, Composition 2.2x, parse 4.2x, formula 1.5x; 9,510 outputs identical.
 
 ## Outcome
-Open, awaiting review.
+Merged 2026-11-16.
