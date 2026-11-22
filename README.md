@@ -12,6 +12,7 @@ By type: bug 73, performance 50, test 15, feature 15, docs 7, ci-build 3, refact
 | 2026-11-22 | json5/json5 | performance | open | [perf: read plain string runs as one slice in parse](https://github.com/json5/json5/pull/425) · [notes](prs/json5/json5/425/README.md) |
 | 2026-11-22 | Keats/tera | performance | open | [perf: avoid materializing contiguous string slices](https://github.com/Keats/tera/pull/1067) · [notes](prs/Keats/tera/1067/README.md) |
 | 2026-11-22 | expr-lang/expr | performance | open | [perf(builtin): avoid quadratic string scans in uniq](https://github.com/expr-lang/expr/pull/1007) · [notes](prs/expr-lang/expr/1007/README.md) |
+| 2026-11-22 | alecthomas/chroma | performance | open | [perf(html): stream tokens line by line instead of materialising all lines](https://github.com/alecthomas/chroma/pull/1528) · [notes](prs/alecthomas/chroma/1528/README.md) |
 | 2026-11-21 | SamsungLabs/LittleBit | bug | open | [Fix split_dim_used, vectorize binary_unpacker, binarize legacy checkpoints at load](https://github.com/SamsungLabs/LittleBit/pull/27) · [notes](prs/SamsungLabs/LittleBit/27/README.md) |
 | 2026-11-21 | levitsky/pyteomics | bug | open | [Fix ZeroDivisionError in fdr() with correction=2 and no decoys](https://github.com/levitsky/pyteomics/pull/247) · [notes](prs/levitsky/pyteomics/247/README.md) |
 | 2026-11-21 | craffel/pretty-midi | bug | open | [Clamp semitones_to_pitch_bend to the MIDI pitch bend range](https://github.com/craffel/pretty-midi/pull/274) · [notes](prs/craffel/pretty-midi/274/README.md) |
