@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**197 PRs** across **106 repos** — 111 merged, 61 open, 25 closed-unmerged
+**198 PRs** across **107 repos** — 111 merged, 62 open, 25 closed-unmerged
 
-By type: bug 85, performance 56, feature 20, test 15, docs 7, refactor 3, ci-build 3, dead-code 3, security 2, other 2, deps 1
+By type: bug 85, performance 57, feature 20, test 15, docs 7, refactor 3, ci-build 3, dead-code 3, security 2, other 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-11-27 | uutils/coreutils | performance | open | [uucore: use embedded English locale without probing the locales dir](https://github.com/uutils/coreutils/pull/16907) · [notes](prs/uutils/coreutils/16907/README.md) |
 | 2026-11-27 | DioxusLabs/blitz | performance | open | [Memoise is_or_contains_block during box construction](https://github.com/DioxusLabs/blitz/pull/1797) · [notes](prs/DioxusLabs/blitz/1797/README.md) |
 | 2026-11-27 | fb55/css-select | performance | open | [perf(pseudos): index sibling positions for :nth-*](https://github.com/fb55/css-select/pull/1954) · [notes](prs/fb55/css-select/1954/README.md) |
 | 2026-11-22 | josdejong/mathjs | feature | open | [feat: add `powmod` for modular exponentiation](https://github.com/josdejong/mathjs/pull/3835) · [notes](prs/josdejong/mathjs/3835/README.md) |
