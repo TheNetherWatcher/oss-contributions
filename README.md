@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**200 PRs** across **109 repos** — 111 merged, 64 open, 25 closed-unmerged
+**201 PRs** across **110 repos** — 111 merged, 65 open, 25 closed-unmerged
 
-By type: bug 86, performance 58, feature 20, test 15, docs 7, refactor 3, ci-build 3, dead-code 3, security 2, other 2, deps 1
+By type: bug 87, performance 58, feature 20, test 15, docs 7, refactor 3, ci-build 3, dead-code 3, security 2, other 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-11-27 | vslinko/obsidian-outliner | bug | open | [Let ArrowLeft leave a checkbox item's note line](https://github.com/vslinko/obsidian-outliner/pull/653) · [notes](prs/vslinko/obsidian-outliner/653/README.md) |
 | 2026-11-27 | Sequel-Ace/Sequel-Ace | bug | open | [#fixed Resolve ~ in SSH config Include lines](https://github.com/Sequel-Ace/Sequel-Ace/pull/2819) · [notes](prs/Sequel-Ace/Sequel-Ace/2819/README.md) |
 | 2026-11-27 | statamic/cms | performance | open | [[6.x] Fix global header :has() rule slowing down large publish forms](https://github.com/statamic/cms/pull/16093) · [notes](prs/statamic/cms/16093/README.md) |
 | 2026-11-27 | uutils/coreutils | performance | open | [uucore: use embedded English locale without probing the locales dir](https://github.com/uutils/coreutils/pull/16907) · [notes](prs/uutils/coreutils/16907/README.md) |
