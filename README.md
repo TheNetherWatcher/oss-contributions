@@ -8,6 +8,7 @@ By type: bug 88, performance 58, feature 20, test 15, docs 7, refactor 3, ci-bui
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-11-28 | vega/vega | bug | open | [fix: keep the cached output as the pulse source in kde, density, regression and loess](https://github.com/vega/vega/pull/4427) · [notes](prs/vega/vega/4427/README.md) |
 | 2026-11-28 | harttle/liquidjs | performance | open | [perf(date): reuse Intl.DateTimeFormat for month and weekday names](https://github.com/harttle/liquidjs/pull/1022) · [notes](prs/harttle/liquidjs/1022/README.md) |
 | 2026-11-28 | oxynote/oxynote | bug | open | [fix(web): round percent unit values like other units](https://github.com/oxynote/oxynote/pull/527) · [notes](prs/oxynote/oxynote/527/README.md) |
 | 2026-11-27 | vslinko/obsidian-outliner | bug | open | [Let ArrowLeft leave a checkbox item's note line](https://github.com/vslinko/obsidian-outliner/pull/653) · [notes](prs/vslinko/obsidian-outliner/653/README.md) |
