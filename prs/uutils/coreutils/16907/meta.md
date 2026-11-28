@@ -3,9 +3,9 @@
 - **Repo:** uutils/coreutils (24452★)
 - **PR:** https://github.com/uutils/coreutils/pull/16907
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-27
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-27
 - **Issue:** uutils/coreutils#16862
 - **Diff:** +17 -4 in 1 file
 - **Languages:** Rust

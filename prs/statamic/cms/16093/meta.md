@@ -3,9 +3,9 @@
 - **Repo:** statamic/cms (4925★)
 - **PR:** https://github.com/statamic/cms/pull/16093
 - **Type:** performance
-- **Status:** open
+- **Status:** closed-unmerged
 - **Opened:** 2026-11-27
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-27
 - **Issue:** https://github.com/statamic/cms/issues/16091
 - **Diff:** +3 -2 in 1 file
 - **Languages:** CSS

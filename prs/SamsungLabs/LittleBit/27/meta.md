@@ -3,9 +3,9 @@
 - **Repo:** SamsungLabs/LittleBit (745★)
 - **PR:** https://github.com/SamsungLabs/LittleBit/pull/27
 - **Type:** bug
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-21
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-22
 - **Issue:** SamsungLabs/LittleBit#26
 - **Diff:** +14 -15 in 3 files
 - **Languages:** Python

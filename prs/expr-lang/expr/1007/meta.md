@@ -3,9 +3,9 @@
 - **Repo:** expr-lang/expr (8068★)
 - **PR:** https://github.com/expr-lang/expr/pull/1007
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-22
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-22
 - **Issue:** -
 - **Diff:** +64 -4 in 2 files
 - **Languages:** Go

@@ -2,9 +2,9 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**202 PRs** across **111 repos** — 111 merged, 66 open, 25 closed-unmerged
+**205 PRs** across **113 repos** — 116 merged, 62 open, 27 closed-unmerged
 
-By type: bug 88, performance 58, feature 20, test 15, docs 7, refactor 3, ci-build 3, dead-code 3, security 2, other 2, deps 1
+By type: bug 89, performance 60, feature 20, test 15, docs 7, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
@@ -14,8 +14,8 @@ By type: bug 88, performance 58, feature 20, test 15, docs 7, refactor 3, ci-bui
 | 2026-11-28 | oxynote/oxynote | bug | open | [fix(web): round percent unit values like other units](https://github.com/oxynote/oxynote/pull/527) · [notes](prs/oxynote/oxynote/527/README.md) |
 | 2026-11-27 | vslinko/obsidian-outliner | bug | open | [Let ArrowLeft leave a checkbox item's note line](https://github.com/vslinko/obsidian-outliner/pull/653) · [notes](prs/vslinko/obsidian-outliner/653/README.md) |
 | 2026-11-27 | Sequel-Ace/Sequel-Ace | bug | open | [#fixed Resolve ~ in SSH config Include lines](https://github.com/Sequel-Ace/Sequel-Ace/pull/2819) · [notes](prs/Sequel-Ace/Sequel-Ace/2819/README.md) |
-| 2026-11-27 | statamic/cms | performance | open | [[6.x] Fix global header :has() rule slowing down large publish forms](https://github.com/statamic/cms/pull/16093) · [notes](prs/statamic/cms/16093/README.md) |
-| 2026-11-27 | uutils/coreutils | performance | open | [uucore: use embedded English locale without probing the locales dir](https://github.com/uutils/coreutils/pull/16907) · [notes](prs/uutils/coreutils/16907/README.md) |
+| 2026-11-27 | statamic/cms | performance | closed-unmerged | [[6.x] Fix global header :has() rule slowing down large publish forms](https://github.com/statamic/cms/pull/16093) · [notes](prs/statamic/cms/16093/README.md) |
+| 2026-11-27 | uutils/coreutils | performance | merged | [uucore: use embedded English locale without probing the locales dir](https://github.com/uutils/coreutils/pull/16907) · [notes](prs/uutils/coreutils/16907/README.md) |
 | 2026-11-27 | DioxusLabs/blitz | performance | open | [Memoise is_or_contains_block during box construction](https://github.com/DioxusLabs/blitz/pull/1797) · [notes](prs/DioxusLabs/blitz/1797/README.md) |
 | 2026-11-27 | fb55/css-select | performance | open | [perf(pseudos): index sibling positions for :nth-*](https://github.com/fb55/css-select/pull/1954) · [notes](prs/fb55/css-select/1954/README.md) |
 | 2026-11-22 | josdejong/mathjs | feature | open | [feat: add `powmod` for modular exponentiation](https://github.com/josdejong/mathjs/pull/3835) · [notes](prs/josdejong/mathjs/3835/README.md) |
@@ -25,25 +25,25 @@ By type: bug 88, performance 58, feature 20, test 15, docs 7, refactor 3, ci-bui
 | 2026-11-22 | craffel/pretty-midi | performance | open | [Store tick-to-time mapping per tempo segment instead of per tick](https://github.com/craffel/pretty-midi/pull/275) · [notes](prs/craffel/pretty-midi/275/README.md) |
 | 2026-11-22 | json5/json5 | performance | open | [perf: read plain string runs as one slice in parse](https://github.com/json5/json5/pull/425) · [notes](prs/json5/json5/425/README.md) |
 | 2026-11-22 | Keats/tera | performance | open | [perf: avoid materializing contiguous string slices](https://github.com/Keats/tera/pull/1067) · [notes](prs/Keats/tera/1067/README.md) |
-| 2026-11-22 | expr-lang/expr | performance | open | [perf(builtin): avoid quadratic string scans in uniq](https://github.com/expr-lang/expr/pull/1007) · [notes](prs/expr-lang/expr/1007/README.md) |
-| 2026-11-22 | alecthomas/chroma | performance | open | [perf(html): stream tokens line by line instead of materialising all lines](https://github.com/alecthomas/chroma/pull/1528) · [notes](prs/alecthomas/chroma/1528/README.md) |
+| 2026-11-22 | expr-lang/expr | performance | merged | [perf(builtin): avoid quadratic string scans in uniq](https://github.com/expr-lang/expr/pull/1007) · [notes](prs/expr-lang/expr/1007/README.md) |
+| 2026-11-22 | alecthomas/chroma | performance | closed-unmerged | [perf(html): stream tokens line by line instead of materialising all lines](https://github.com/alecthomas/chroma/pull/1528) · [notes](prs/alecthomas/chroma/1528/README.md) |
 | 2026-11-21 | gonum/gonum | other | open | [A+C: add Bharat Kaurav](https://github.com/gonum/gonum/pull/2142) · [notes](prs/gonum/gonum/2142/README.md) |
 | 2026-11-21 | gonum/gonum | bug | open | [stat: return last sample instead of panicking in weighted Quantile at p=1](https://github.com/gonum/gonum/pull/2141) · [notes](prs/gonum/gonum/2141/README.md) |
 | 2026-11-21 | josdejong/mathjs | performance | open | [perf: use Miller-Rabin for large bigints in isPrime](https://github.com/josdejong/mathjs/pull/3831) · [notes](prs/josdejong/mathjs/3831/README.md) |
 | 2026-11-21 | josdejong/mathjs | bug | open | [fix: use distinct Miller-Rabin bases for large BigNumbers in isPrime](https://github.com/josdejong/mathjs/pull/3830) · [notes](prs/josdejong/mathjs/3830/README.md) |
-| 2026-11-21 | sympozium-ai/sympozium | feature | open | [feat(ensemble): add cleanup policy to agentConfigs for scheduled runs](https://github.com/sympozium-ai/sympozium/pull/713) · [notes](prs/sympozium-ai/sympozium/713/README.md) |
+| 2026-11-21 | sympozium-ai/sympozium | feature | merged | [feat(ensemble): add cleanup policy to agentConfigs for scheduled runs](https://github.com/sympozium-ai/sympozium/pull/713) · [notes](prs/sympozium-ai/sympozium/713/README.md) |
 | 2026-11-21 | ClickHouse/clickhouse-go | performance | open | [perf(column): scan Array(String) into []string without reflection](https://github.com/ClickHouse/clickhouse-go/pull/2152) · [notes](prs/ClickHouse/clickhouse-go/2152/README.md) |
 | 2026-11-21 | ClickHouse/clickhouse-go | bug | open | [fix: stop HTTP compression settings after SET readonly = 1](https://github.com/ClickHouse/clickhouse-go/pull/2151) · [notes](prs/ClickHouse/clickhouse-go/2151/README.md) |
 | 2026-11-21 | VHDL-LS/rust_hdl | performance | merged | [perf(vhdl_syntax): compare Latin-1 strings without allocating](https://github.com/VHDL-LS/rust_hdl/pull/537) · [notes](prs/VHDL-LS/rust_hdl/537/README.md) |
 | 2026-11-21 | MIT-LCP/wfdb-python | bug | merged | [Return 0 from calc_mean_hr when filters remove all intervals](https://github.com/MIT-LCP/wfdb-python/pull/636) · [notes](prs/MIT-LCP/wfdb-python/636/README.md) |
 | 2026-11-21 | zerobrewhq/zerobrew | feature | open | [feat(zb_core, zb_io, zb_cli): show formula caveats after install and in info](https://github.com/zerobrewhq/zerobrew/pull/506) · [notes](prs/zerobrewhq/zerobrew/506/README.md) |
 | 2026-11-21 | quickjs-ng/quickjs | bug | open | [Free the value when a lazy prototype property fails to set up](https://github.com/quickjs-ng/quickjs/pull/1937) · [notes](prs/quickjs-ng/quickjs/1937/README.md) |
-| 2026-11-21 | mitsuhiko/minijinja | bug | open | [fix(contrib): detect comments after unterminated entities in striptags](https://github.com/mitsuhiko/minijinja/pull/1036) · [notes](prs/mitsuhiko/minijinja/1036/README.md) |
+| 2026-11-21 | mitsuhiko/minijinja | bug | merged | [fix(contrib): detect comments after unterminated entities in striptags](https://github.com/mitsuhiko/minijinja/pull/1036) · [notes](prs/mitsuhiko/minijinja/1036/README.md) |
 | 2026-11-21 | zerobrewhq/zerobrew | bug | open | [fix(zb_io, zb_cli): keep migrating when a Homebrew formula was removed upstream](https://github.com/zerobrewhq/zerobrew/pull/505) · [notes](prs/zerobrewhq/zerobrew/505/README.md) |
 | 2026-11-21 | levitsky/pyteomics | bug | open | [Respect fixed intercept b in linear_regression when a is not given](https://github.com/levitsky/pyteomics/pull/248) · [notes](prs/levitsky/pyteomics/248/README.md) |
 | 2026-11-21 | craffel/pretty-midi | bug | open | [Clamp semitones_to_pitch_bend to the MIDI pitch bend range](https://github.com/craffel/pretty-midi/pull/274) · [notes](prs/craffel/pretty-midi/274/README.md) |
 | 2026-11-21 | levitsky/pyteomics | bug | open | [Fix ZeroDivisionError in fdr() with correction=2 and no decoys](https://github.com/levitsky/pyteomics/pull/247) · [notes](prs/levitsky/pyteomics/247/README.md) |
-| 2026-11-21 | SamsungLabs/LittleBit | bug | open | [Fix split_dim_used, vectorize binary_unpacker, binarize legacy checkpoints at load](https://github.com/SamsungLabs/LittleBit/pull/27) · [notes](prs/SamsungLabs/LittleBit/27/README.md) |
+| 2026-11-21 | SamsungLabs/LittleBit | bug | merged | [Fix split_dim_used, vectorize binary_unpacker, binarize legacy checkpoints at load](https://github.com/SamsungLabs/LittleBit/pull/27) · [notes](prs/SamsungLabs/LittleBit/27/README.md) |
 | 2026-11-18 | bitsandbytes-foundation/bitsandbytes | bug | open | [Fix CPU 4-bit dequantization for non-contiguous weight and absmax](https://github.com/bitsandbytes-foundation/bitsandbytes/pull/2149) · [notes](prs/bitsandbytes-foundation/bitsandbytes/2149/README.md) |
 | 2026-11-15 | huggingface/transformers | performance | merged | [Skip added-token trie scan when no token can match](https://github.com/huggingface/transformers/pull/50781) · [notes](prs/huggingface/transformers/50781/README.md) |
 | 2026-11-15 | huggingface/transformers | performance | merged | [Speed up StopStringCriteria init and fix its cache never hitting](https://github.com/huggingface/transformers/pull/50780) · [notes](prs/huggingface/transformers/50780/README.md) |

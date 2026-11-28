@@ -3,9 +3,9 @@
 - **Repo:** sympozium-ai/sympozium (676★)
 - **PR:** https://github.com/sympozium-ai/sympozium/pull/713
 - **Type:** feature
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-21
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-27
 - **Issue:** sympozium-ai/sympozium#213
 - **Diff:** +135 -0 in 13 files
 - **Languages:** Go,YAML,Markdown

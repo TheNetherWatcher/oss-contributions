@@ -3,9 +3,9 @@
 - **Repo:** alecthomas/chroma (5085★)
 - **PR:** https://github.com/alecthomas/chroma/pull/1528
 - **Type:** performance
-- **Status:** open
+- **Status:** closed-unmerged
 - **Opened:** 2026-11-22
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-22
 - **Issue:** -
 - **Diff:** +66 -7 in 2 files
 - **Languages:** Go

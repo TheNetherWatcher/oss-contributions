@@ -3,9 +3,9 @@
 - **Repo:** mitsuhiko/minijinja (2828★)
 - **PR:** https://github.com/mitsuhiko/minijinja/pull/1036
 - **Type:** bug
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-21
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-27
 - **Issue:** mitsuhiko/minijinja#1035
 - **Diff:** +5 -1 in 3 files
 - **Languages:** Rust,Markdown

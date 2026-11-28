@@ -1,5 +1,5 @@
 # uucore: use embedded English locale without probing the locales dir
-uutils/coreutils · https://github.com/uutils/coreutils/pull/16907 · performance · open · opened 2026-11-27
+uutils/coreutils · https://github.com/uutils/coreutils/pull/16907 · performance · merged · opened 2026-11-27
 
 ## What we did
 English runs now take the embedded bundle straight away instead of locating the locales directory and reading the English .ftl files from disk.
@@ -14,4 +14,4 @@ build.rs always embeds en-US for uucore and the utility, so the disk lookup only
 ~25 fewer syscalls per English run, ~6% faster startup for echo/true.
 
 ## Outcome
-Open, awaiting review.
+Merged on 2026-11-27 after two review rounds (sylvestre: check embedded locale once; oech3: strace test proving the locales dir is not touched).
