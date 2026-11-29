@@ -9,6 +9,7 @@ By type: bug 89, performance 60, feature 20, test 15, docs 7, ci-build 3, refact
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
 | 2026-12-05 | puzpuzpuz/xsync | performance | open | [Keep zero value RBMutex readers off the fast path](https://github.com/puzpuzpuz/xsync/pull/227) · [notes](prs/puzpuzpuz/xsync/227/README.md) |
+| 2026-11-29 | SamsungLabs/LittleBit | bug | merged | [PPL eval: honor --batch_size, skip logits copy, sum token losses in fp32](https://github.com/SamsungLabs/LittleBit/pull/29) · [notes](prs/SamsungLabs/LittleBit/29/README.md) |
 | 2026-11-29 | SamsungLabs/LittleBit | performance | merged | [Fold scale vectors into the binary factors at inference load (up to 4.3x per layer on CUDA)](https://github.com/SamsungLabs/LittleBit/pull/28) · [notes](prs/SamsungLabs/LittleBit/28/README.md) |
 | 2026-11-28 | harttle/liquidjs | performance | open | [perf(truncatewords): stop scanning once enough words are found](https://github.com/harttle/liquidjs/pull/1023) · [notes](prs/harttle/liquidjs/1023/README.md) |
 | 2026-11-28 | vega/vega | bug | open | [fix: keep the cached output as the pulse source in kde, density, regression and loess](https://github.com/vega/vega/pull/4427) · [notes](prs/vega/vega/4427/README.md) |
