@@ -8,6 +8,7 @@ By type: bug 89, performance 60, feature 20, test 15, docs 7, ci-build 3, refact
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-05 | danbooru/danbooru | performance | open | [Fix #7010: Comment sections are slow and huge for users who can edit comments](https://github.com/danbooru/danbooru/pull/7050) · [notes](prs/danbooru/danbooru/7050/README.md) |
 | 2026-12-05 | danbooru/danbooru | performance | open | [Fix #6972: `commentary:false` searches time out](https://github.com/danbooru/danbooru/pull/7049) · [notes](prs/danbooru/danbooru/7049/README.md) |
 | 2026-12-05 | go-ldap/ldap | performance | open | [perf: cut ParseDN allocations for DNs without escapes](https://github.com/go-ldap/ldap/pull/659) · [notes](prs/go-ldap/ldap/659/README.md) |
 | 2026-12-05 | corazawaf/coraza | performance | open | [fix(auditlog): attach a rule's error log once instead of per match](https://github.com/corazawaf/coraza/pull/1893) · [notes](prs/corazawaf/coraza/1893/README.md) |
