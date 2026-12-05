@@ -8,6 +8,7 @@ By type: bug 89, performance 60, feature 20, test 15, docs 7, ci-build 3, refact
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-05 | puzpuzpuz/xsync | performance | open | [Keep zero value RBMutex readers off the fast path](https://github.com/puzpuzpuz/xsync/pull/227) · [notes](prs/puzpuzpuz/xsync/227/README.md) |
 | 2026-11-28 | harttle/liquidjs | performance | open | [perf(truncatewords): stop scanning once enough words are found](https://github.com/harttle/liquidjs/pull/1023) · [notes](prs/harttle/liquidjs/1023/README.md) |
 | 2026-11-28 | vega/vega | bug | open | [fix: keep the cached output as the pulse source in kde, density, regression and loess](https://github.com/vega/vega/pull/4427) · [notes](prs/vega/vega/4427/README.md) |
 | 2026-11-28 | harttle/liquidjs | performance | open | [perf(date): reuse Intl.DateTimeFormat for month and weekday names](https://github.com/harttle/liquidjs/pull/1022) · [notes](prs/harttle/liquidjs/1022/README.md) |
