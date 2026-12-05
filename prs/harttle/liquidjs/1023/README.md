@@ -1,5 +1,5 @@
 # perf(truncatewords): stop scanning once enough words are found
-harttle/liquidjs · https://github.com/harttle/liquidjs/pull/1023 · performance · open · opened 2026-11-28
+harttle/liquidjs · https://github.com/harttle/liquidjs/pull/1023 · performance · merged · opened 2026-11-28
 
 ## What we did
 Scan words lazily with /\S+/g, stop at the limit (floored, as slice did), and add the ellipsis only if anything follows the last kept word.
@@ -14,4 +14,4 @@ The existing specs already pin the tricky whitespace rules (trailing whitespace 
 200 strings, truncatewords: 30, median of 9 runs on Node 24, M4 Pro; rendered output hash identical.
 
 ## Outcome
-Open, awaiting review.
+Merged on 2026-11-28.

@@ -14,4 +14,4 @@ The factorisation W = diag(u1)·U·diag(u2·v1)·V·diag(v2) folds exactly, so p
 RTX 4090 (RunPod) and Apple MPS microbenchmarks per LittleBitLinear across token counts; fp16 left on the old overflow-safe path.
 
 ## Outcome
-Merged 2026-12-03.
+Merged on 2026-12-03.

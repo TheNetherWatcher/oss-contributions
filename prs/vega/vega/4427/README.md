@@ -1,5 +1,5 @@
 # fix: keep the cached output as the pulse source in kde, density, regression and loess
-vega/vega · https://github.com/vega/vega/pull/4427 · bug · open · opened 2026-11-28
+vega/vega · https://github.com/vega/vega/pull/4427 · bug · merged · opened 2026-11-28
 
 ## What we did
 Set out.source = this.value on both paths, matching what quantile already does on its no-recompute path.
@@ -14,4 +14,4 @@ One line per transform, consistent with an existing transform in the same packag
 New per-transform tests pass; before the fix they fail (null source).
 
 ## Outcome
-Open, awaiting review.
+Merged on 2026-12-03.

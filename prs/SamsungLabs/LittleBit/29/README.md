@@ -14,4 +14,4 @@ Summing per-token losses in fp32 is the standard exact formulation, and shifting
 Qwen3-0.6B wikitext2 on RTX 4090 and MPS, compared against an fp32 reference.
 
 ## Outcome
-Merged 2026-12-03.
+Merged on 2026-12-03.

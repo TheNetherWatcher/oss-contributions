@@ -3,9 +3,9 @@
 - **Repo:** prospector-dev/prospector (2084★)
 - **PR:** https://github.com/prospector-dev/prospector/pull/866
 - **Type:** feature
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-22
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-04
 - **Issue:** prospector-dev/prospector#376
 - **Diff:** +196 -10 in 11 files
 - **Languages:** Python

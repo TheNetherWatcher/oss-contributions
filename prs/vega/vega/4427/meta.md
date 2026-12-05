@@ -3,9 +3,9 @@
 - **Repo:** vega/vega (12056★)
 - **PR:** https://github.com/vega/vega/pull/4427
 - **Type:** bug
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-28
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-03
 - **Issue:** https://github.com/vega/vega/issues/4426
 - **Diff:** +77 -4 in 8 files
 - **Languages:** JavaScript

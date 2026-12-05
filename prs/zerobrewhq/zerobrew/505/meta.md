@@ -3,9 +3,9 @@
 - **Repo:** zerobrewhq/zerobrew (8271★)
 - **PR:** https://github.com/zerobrewhq/zerobrew/pull/505
 - **Type:** bug
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-21
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-01
 - **Issue:** zerobrewhq/zerobrew#502
 - **Diff:** +123 -21 in 3 files
 - **Languages:** Rust,Markdown

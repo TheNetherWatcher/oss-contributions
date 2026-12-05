@@ -3,9 +3,9 @@
 - **Repo:** harttle/liquidjs (1890★)
 - **PR:** https://github.com/harttle/liquidjs/pull/1023
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-28
-- **Closed/merged:** -
+- **Closed/merged:** 2026-11-28
 - **Issue:** -
 - **Diff:** +7 -3 in 1 file
 - **Languages:** TypeScript

@@ -2,9 +2,9 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**205 PRs** across **113 repos** — 116 merged, 62 open, 27 closed-unmerged
+**214 PRs** across **119 repos** — 125 merged, 62 open, 27 closed-unmerged
 
-By type: bug 89, performance 60, feature 20, test 15, docs 7, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 90, performance 68, feature 20, test 15, docs 7, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
@@ -17,9 +17,9 @@ By type: bug 89, performance 60, feature 20, test 15, docs 7, ci-build 3, refact
 | 2026-12-05 | puzpuzpuz/xsync | performance | open | [Keep zero value RBMutex readers off the fast path](https://github.com/puzpuzpuz/xsync/pull/227) · [notes](prs/puzpuzpuz/xsync/227/README.md) |
 | 2026-11-29 | SamsungLabs/LittleBit | bug | merged | [PPL eval: honor --batch_size, skip logits copy, sum token losses in fp32](https://github.com/SamsungLabs/LittleBit/pull/29) · [notes](prs/SamsungLabs/LittleBit/29/README.md) |
 | 2026-11-29 | SamsungLabs/LittleBit | performance | merged | [Fold scale vectors into the binary factors at inference load (up to 4.3x per layer on CUDA)](https://github.com/SamsungLabs/LittleBit/pull/28) · [notes](prs/SamsungLabs/LittleBit/28/README.md) |
-| 2026-11-28 | harttle/liquidjs | performance | open | [perf(truncatewords): stop scanning once enough words are found](https://github.com/harttle/liquidjs/pull/1023) · [notes](prs/harttle/liquidjs/1023/README.md) |
-| 2026-11-28 | vega/vega | bug | open | [fix: keep the cached output as the pulse source in kde, density, regression and loess](https://github.com/vega/vega/pull/4427) · [notes](prs/vega/vega/4427/README.md) |
-| 2026-11-28 | harttle/liquidjs | performance | open | [perf(date): reuse Intl.DateTimeFormat for month and weekday names](https://github.com/harttle/liquidjs/pull/1022) · [notes](prs/harttle/liquidjs/1022/README.md) |
+| 2026-11-28 | harttle/liquidjs | performance | merged | [perf(truncatewords): stop scanning once enough words are found](https://github.com/harttle/liquidjs/pull/1023) · [notes](prs/harttle/liquidjs/1023/README.md) |
+| 2026-11-28 | vega/vega | bug | merged | [fix: keep the cached output as the pulse source in kde, density, regression and loess](https://github.com/vega/vega/pull/4427) · [notes](prs/vega/vega/4427/README.md) |
+| 2026-11-28 | harttle/liquidjs | performance | merged | [perf(date): reuse Intl.DateTimeFormat for month and weekday names](https://github.com/harttle/liquidjs/pull/1022) · [notes](prs/harttle/liquidjs/1022/README.md) |
 | 2026-11-28 | oxynote/oxynote | bug | open | [fix(web): round percent unit values like other units](https://github.com/oxynote/oxynote/pull/527) · [notes](prs/oxynote/oxynote/527/README.md) |
 | 2026-11-27 | vslinko/obsidian-outliner | bug | open | [Let ArrowLeft leave a checkbox item's note line](https://github.com/vslinko/obsidian-outliner/pull/653) · [notes](prs/vslinko/obsidian-outliner/653/README.md) |
 | 2026-11-27 | Sequel-Ace/Sequel-Ace | bug | open | [#fixed Resolve ~ in SSH config Include lines](https://github.com/Sequel-Ace/Sequel-Ace/pull/2819) · [notes](prs/Sequel-Ace/Sequel-Ace/2819/README.md) |
@@ -29,7 +29,7 @@ By type: bug 89, performance 60, feature 20, test 15, docs 7, ci-build 3, refact
 | 2026-11-27 | fb55/css-select | performance | open | [perf(pseudos): index sibling positions for :nth-*](https://github.com/fb55/css-select/pull/1954) · [notes](prs/fb55/css-select/1954/README.md) |
 | 2026-11-22 | josdejong/mathjs | feature | open | [feat: add `powmod` for modular exponentiation](https://github.com/josdejong/mathjs/pull/3835) · [notes](prs/josdejong/mathjs/3835/README.md) |
 | 2026-11-22 | sharkdp/fd | feature | open | [Add --ctime-within and --ctime-before options](https://github.com/sharkdp/fd/pull/2239) · [notes](prs/sharkdp/fd/2239/README.md) |
-| 2026-11-22 | prospector-dev/prospector | feature | open | [Support profiles in the `[tool.prospector]` table of pyproject.toml](https://github.com/prospector-dev/prospector/pull/866) · [notes](prs/prospector-dev/prospector/866/README.md) |
+| 2026-11-22 | prospector-dev/prospector | feature | merged | [Support profiles in the `[tool.prospector]` table of pyproject.toml](https://github.com/prospector-dev/prospector/pull/866) · [notes](prs/prospector-dev/prospector/866/README.md) |
 | 2026-11-22 | zoolutions/sidekiq-unique-jobs | bug | open | [fix(lock): score until_expired digests in seconds, not milliseconds](https://github.com/zoolutions/sidekiq-unique-jobs/pull/1041) · [notes](prs/zoolutions/sidekiq-unique-jobs/1041/README.md) |
 | 2026-11-22 | craffel/pretty-midi | performance | open | [Store tick-to-time mapping per tempo segment instead of per tick](https://github.com/craffel/pretty-midi/pull/275) · [notes](prs/craffel/pretty-midi/275/README.md) |
 | 2026-11-22 | json5/json5 | performance | open | [perf: read plain string runs as one slice in parse](https://github.com/json5/json5/pull/425) · [notes](prs/json5/json5/425/README.md) |
@@ -45,11 +45,11 @@ By type: bug 89, performance 60, feature 20, test 15, docs 7, ci-build 3, refact
 | 2026-11-21 | ClickHouse/clickhouse-go | bug | open | [fix: stop HTTP compression settings after SET readonly = 1](https://github.com/ClickHouse/clickhouse-go/pull/2151) · [notes](prs/ClickHouse/clickhouse-go/2151/README.md) |
 | 2026-11-21 | VHDL-LS/rust_hdl | performance | merged | [perf(vhdl_syntax): compare Latin-1 strings without allocating](https://github.com/VHDL-LS/rust_hdl/pull/537) · [notes](prs/VHDL-LS/rust_hdl/537/README.md) |
 | 2026-11-21 | MIT-LCP/wfdb-python | bug | merged | [Return 0 from calc_mean_hr when filters remove all intervals](https://github.com/MIT-LCP/wfdb-python/pull/636) · [notes](prs/MIT-LCP/wfdb-python/636/README.md) |
-| 2026-11-21 | zerobrewhq/zerobrew | feature | open | [feat(zb_core, zb_io, zb_cli): show formula caveats after install and in info](https://github.com/zerobrewhq/zerobrew/pull/506) · [notes](prs/zerobrewhq/zerobrew/506/README.md) |
+| 2026-11-21 | zerobrewhq/zerobrew | feature | merged | [feat(zb_core, zb_io, zb_cli): show formula caveats after install and in info](https://github.com/zerobrewhq/zerobrew/pull/506) · [notes](prs/zerobrewhq/zerobrew/506/README.md) |
 | 2026-11-21 | quickjs-ng/quickjs | bug | open | [Free the value when a lazy prototype property fails to set up](https://github.com/quickjs-ng/quickjs/pull/1937) · [notes](prs/quickjs-ng/quickjs/1937/README.md) |
 | 2026-11-21 | mitsuhiko/minijinja | bug | merged | [fix(contrib): detect comments after unterminated entities in striptags](https://github.com/mitsuhiko/minijinja/pull/1036) · [notes](prs/mitsuhiko/minijinja/1036/README.md) |
-| 2026-11-21 | zerobrewhq/zerobrew | bug | open | [fix(zb_io, zb_cli): keep migrating when a Homebrew formula was removed upstream](https://github.com/zerobrewhq/zerobrew/pull/505) · [notes](prs/zerobrewhq/zerobrew/505/README.md) |
-| 2026-11-21 | levitsky/pyteomics | bug | open | [Respect fixed intercept b in linear_regression when a is not given](https://github.com/levitsky/pyteomics/pull/248) · [notes](prs/levitsky/pyteomics/248/README.md) |
+| 2026-11-21 | zerobrewhq/zerobrew | bug | merged | [fix(zb_io, zb_cli): keep migrating when a Homebrew formula was removed upstream](https://github.com/zerobrewhq/zerobrew/pull/505) · [notes](prs/zerobrewhq/zerobrew/505/README.md) |
+| 2026-11-21 | levitsky/pyteomics | bug | merged | [Respect fixed intercept b in linear_regression when a is not given](https://github.com/levitsky/pyteomics/pull/248) · [notes](prs/levitsky/pyteomics/248/README.md) |
 | 2026-11-21 | craffel/pretty-midi | bug | open | [Clamp semitones_to_pitch_bend to the MIDI pitch bend range](https://github.com/craffel/pretty-midi/pull/274) · [notes](prs/craffel/pretty-midi/274/README.md) |
 | 2026-11-21 | levitsky/pyteomics | bug | open | [Fix ZeroDivisionError in fdr() with correction=2 and no decoys](https://github.com/levitsky/pyteomics/pull/247) · [notes](prs/levitsky/pyteomics/247/README.md) |
 | 2026-11-21 | SamsungLabs/LittleBit | bug | merged | [Fix split_dim_used, vectorize binary_unpacker, binarize legacy checkpoints at load](https://github.com/SamsungLabs/LittleBit/pull/27) · [notes](prs/SamsungLabs/LittleBit/27/README.md) |
