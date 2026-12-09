@@ -8,6 +8,7 @@ By type: bug 90, performance 68, feature 20, test 15, docs 7, ci-build 3, refact
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-09 | uutils/coreutils | performance | open | [uucore: skip the locales dir for locales without a translation](https://github.com/uutils/coreutils/pull/17330) · [notes](prs/uutils/coreutils/17330/README.md) |
 | 2026-12-05 | mholt/PapaParse | performance | open | [Speed up unparse by skipping the quote escape and merging the quoting scans](https://github.com/mholt/PapaParse/pull/1217) · [notes](prs/mholt/PapaParse/1217/README.md) |
 | 2026-12-05 | danbooru/danbooru | performance | open | [Fix #7010: Comment sections are slow and huge for users who can edit comments](https://github.com/danbooru/danbooru/pull/7050) · [notes](prs/danbooru/danbooru/7050/README.md) |
 | 2026-12-05 | danbooru/danbooru | performance | open | [Fix #6972: `commentary:false` searches time out](https://github.com/danbooru/danbooru/pull/7049) · [notes](prs/danbooru/danbooru/7049/README.md) |
