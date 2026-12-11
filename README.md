@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**214 PRs** across **119 repos** — 125 merged, 62 open, 27 closed-unmerged
+**215 PRs** across **120 repos** — 125 merged, 63 open, 27 closed-unmerged
 
-By type: bug 90, performance 68, feature 20, test 15, docs 7, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 90, performance 69, feature 20, test 15, docs 7, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-11 | Python-Markdown/markdown | performance | open | [Fix quadratic time for inline tails in a paragraph with many elements](https://github.com/Python-Markdown/markdown/pull/1742) · [notes](prs/Python-Markdown/markdown/1742/README.md) |
 | 2026-12-11 | toss/es-toolkit | bug | open | [fix[compat/get, has, hasIn, unset, omit]: treat leading/trailing dots as deep paths](https://github.com/toss/es-toolkit/pull/2261) · [notes](prs/toss/es-toolkit/2261/README.md) |
 | 2026-12-11 | toss/es-toolkit | bug | open | [fix[percentile]: compute nearest rank without floating-point drift](https://github.com/toss/es-toolkit/pull/2260) · [notes](prs/toss/es-toolkit/2260/README.md) |
 | 2026-12-11 | TA-Lib/ta-lib | feature | open | [DISPARITY: Disparity Index (#698)](https://github.com/TA-Lib/ta-lib/pull/700) · [notes](prs/TA-Lib/ta-lib/700/README.md) |
