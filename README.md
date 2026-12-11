@@ -8,6 +8,7 @@ By type: bug 90, performance 68, feature 20, test 15, docs 7, ci-build 3, refact
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-11 | samber/lo | docs | open | [doc: Subset and Slice return a view, not a copy](https://github.com/samber/lo/pull/1106) · [notes](prs/samber/lo/1106/README.md) |
 | 2026-12-10 | gocarina/gocsv | performance | open | [Switch on reflect kind instead of boxing each field](https://github.com/gocarina/gocsv/pull/336) · [notes](prs/gocarina/gocsv/336/README.md) |
 | 2026-12-10 | vektah/gqlparser | performance | open | [validator: sort rules once instead of after every append](https://github.com/vektah/gqlparser/pull/550) · [notes](prs/vektah/gqlparser/550/README.md) |
 | 2026-12-09 | uutils/coreutils | performance | open | [uucore: skip the locales dir for locales without a translation](https://github.com/uutils/coreutils/pull/17330) · [notes](prs/uutils/coreutils/17330/README.md) |
