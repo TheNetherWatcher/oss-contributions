@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**216 PRs** across **121 repos** — 125 merged, 64 open, 27 closed-unmerged
+**217 PRs** across **122 repos** — 125 merged, 65 open, 27 closed-unmerged
 
-By type: bug 90, performance 70, feature 20, test 15, docs 7, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 90, performance 71, feature 20, test 15, docs 7, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-11 | medialab/xan | performance | open | [Improving performance of xan from -f=json](https://github.com/medialab/xan/pull/1282) · [notes](prs/medialab/xan/1282/README.md) |
 | 2026-12-11 | libssh2/libssh2 | performance | open | [transport: decrypt each packet chunk in one crypt() call](https://github.com/libssh2/libssh2/pull/2761) · [notes](prs/libssh2/libssh2/2761/README.md) |
 | 2026-12-11 | Python-Markdown/markdown | performance | open | [Fix quadratic time for inline tails in a paragraph with many elements](https://github.com/Python-Markdown/markdown/pull/1742) · [notes](prs/Python-Markdown/markdown/1742/README.md) |
 | 2026-12-11 | toss/es-toolkit | bug | open | [fix[compat/get, has, hasIn, unset, omit]: treat leading/trailing dots as deep paths](https://github.com/toss/es-toolkit/pull/2261) · [notes](prs/toss/es-toolkit/2261/README.md) |
