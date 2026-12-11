@@ -8,6 +8,7 @@ By type: bug 90, performance 68, feature 20, test 15, docs 7, ci-build 3, refact
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-11 | toss/es-toolkit | bug | open | [fix[percentile]: compute nearest rank without floating-point drift](https://github.com/toss/es-toolkit/pull/2260) · [notes](prs/toss/es-toolkit/2260/README.md) |
 | 2026-12-11 | TA-Lib/ta-lib | feature | open | [DISPARITY: Disparity Index (#698)](https://github.com/TA-Lib/ta-lib/pull/700) · [notes](prs/TA-Lib/ta-lib/700/README.md) |
 | 2026-12-11 | samber/lo | docs | open | [doc: Subset and Slice return a view, not a copy](https://github.com/samber/lo/pull/1106) · [notes](prs/samber/lo/1106/README.md) |
 | 2026-12-10 | gocarina/gocsv | performance | open | [Switch on reflect kind instead of boxing each field](https://github.com/gocarina/gocsv/pull/336) · [notes](prs/gocarina/gocsv/336/README.md) |
