@@ -8,6 +8,7 @@ By type: bug 90, performance 71, feature 20, test 15, docs 7, ci-build 3, refact
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-19 | olekukonko/tablewriter | bug | open | [fix(renderer): keep multi-line body cells in one row for HTML and Markdown](https://github.com/olekukonko/tablewriter/pull/419) · [notes](prs/olekukonko/tablewriter/419/README.md) |
 | 2026-12-11 | medialab/xan | performance | open | [Improving performance of xan from -f=json](https://github.com/medialab/xan/pull/1282) · [notes](prs/medialab/xan/1282/README.md) |
 | 2026-12-11 | libssh2/libssh2 | performance | open | [transport: decrypt each packet chunk in one crypt() call](https://github.com/libssh2/libssh2/pull/2761) · [notes](prs/libssh2/libssh2/2761/README.md) |
 | 2026-12-11 | Python-Markdown/markdown | performance | open | [Fix quadratic time for inline tails in a paragraph with many elements](https://github.com/Python-Markdown/markdown/pull/1742) · [notes](prs/Python-Markdown/markdown/1742/README.md) |
