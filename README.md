@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**217 PRs** across **122 repos** — 125 merged, 65 open, 27 closed-unmerged
+**218 PRs** across **123 repos** — 125 merged, 66 open, 27 closed-unmerged
 
-By type: bug 90, performance 71, feature 20, test 15, docs 7, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 91, performance 71, feature 20, test 15, docs 7, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-22 | johnkerl/miller | bug | open | [`mlr step`: keep records in groups shorter than the `shift_lead` or `slwin` look-ahead](https://github.com/johnkerl/miller/pull/2458) · [notes](prs/johnkerl/miller/2458/README.md) |
 | 2026-12-19 | http-kit/http-kit | bug | open | [[fix] [#595] Stream lazy seq response bodies](https://github.com/http-kit/http-kit/pull/623) · [notes](prs/http-kit/http-kit/623/README.md) |
 | 2026-12-19 | olekukonko/tablewriter | bug | open | [fix(renderer): keep multi-line body cells in one row for HTML and Markdown](https://github.com/olekukonko/tablewriter/pull/419) · [notes](prs/olekukonko/tablewriter/419/README.md) |
 | 2026-12-11 | medialab/xan | performance | open | [Improving performance of xan from -f=json](https://github.com/medialab/xan/pull/1282) · [notes](prs/medialab/xan/1282/README.md) |
