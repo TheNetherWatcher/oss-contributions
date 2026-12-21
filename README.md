@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**221 PRs** across **124 repos** — 125 merged, 69 open, 27 closed-unmerged
+**222 PRs** across **125 repos** — 125 merged, 70 open, 27 closed-unmerged
 
-By type: bug 93, performance 71, feature 21, test 15, docs 7, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 93, performance 71, feature 22, test 15, docs 7, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-21 | mampfes/hacs_waste_collection_schedule | feature | open | [feat(source_shell): keep current year when only next year is offered](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8637) · [notes](prs/mampfes/hacs_waste_collection_schedule/8637/README.md) |
 | 2026-12-21 | samanhappy/mcphub | feature | open | [feat: reconcile userGroups in settings sync (#1823)](https://github.com/samanhappy/mcphub/pull/1940) · [notes](prs/samanhappy/mcphub/1940/README.md) |
 | 2026-12-21 | johnkerl/miller | bug | open | [Don't add a trailing newline to folded fields in DCF input](https://github.com/johnkerl/miller/pull/2463) · [notes](prs/johnkerl/miller/2463/README.md) |
 | 2026-12-21 | johnkerl/miller | bug | open | [Keep the original text of dates and timestamps in YAML input](https://github.com/johnkerl/miller/pull/2460) · [notes](prs/johnkerl/miller/2460/README.md) |
