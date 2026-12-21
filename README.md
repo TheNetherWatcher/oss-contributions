@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**227 PRs** across **128 repos** — 125 merged, 75 open, 27 closed-unmerged
+**228 PRs** across **128 repos** — 125 merged, 76 open, 27 closed-unmerged
 
-By type: bug 97, performance 72, feature 22, test 15, docs 7, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 98, performance 72, feature 22, test 15, docs 7, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-21 | danbooru/danbooru | bug | open | [Fix #7205: Banning or unbanning an artist edits every post during the request, inside one transaction](https://github.com/danbooru/danbooru/pull/7370) · [notes](prs/danbooru/danbooru/7370/README.md) |
 | 2026-12-21 | danbooru/danbooru | performance | open | [Fix #7213: Every API request writes to the API key's row twice](https://github.com/danbooru/danbooru/pull/7369) · [notes](prs/danbooru/danbooru/7369/README.md) |
 | 2026-12-21 | ical4j/ical4j | bug | open | [fix: apply BYDAY offsets that limit BYMONTHDAY or BYYEARDAY](https://github.com/ical4j/ical4j/pull/1033) · [notes](prs/ical4j/ical4j/1033/README.md) |
 | 2026-12-21 | Zaneham/Booth | bug | open | [triton: a reassigned tile replaces the old one](https://github.com/Zaneham/Booth/pull/243) · [notes](prs/Zaneham/Booth/243/README.md) |
