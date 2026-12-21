@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**223 PRs** across **126 repos** — 125 merged, 71 open, 27 closed-unmerged
+**224 PRs** across **127 repos** — 125 merged, 72 open, 27 closed-unmerged
 
-By type: bug 94, performance 71, feature 22, test 15, docs 7, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 95, performance 71, feature 22, test 15, docs 7, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-21 | ical4j/ical4j | bug | open | [fix: find distant BYMONTHDAY and BYYEARDAY dates in sub-daily rules](https://github.com/ical4j/ical4j/pull/1031) · [notes](prs/ical4j/ical4j/1031/README.md) |
 | 2026-12-21 | erlang/otp | bug | open | [asn1: Fix decoding of binary encoded REALs](https://github.com/erlang/otp/pull/12478) · [notes](prs/erlang/otp/12478/README.md) |
 | 2026-12-21 | mampfes/hacs_waste_collection_schedule | feature | open | [feat(source_shell): keep current year when only next year is offered](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8637) · [notes](prs/mampfes/hacs_waste_collection_schedule/8637/README.md) |
 | 2026-12-21 | samanhappy/mcphub | feature | open | [feat: reconcile userGroups in settings sync (#1823)](https://github.com/samanhappy/mcphub/pull/1940) · [notes](prs/samanhappy/mcphub/1940/README.md) |
