@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**225 PRs** across **128 repos** — 125 merged, 73 open, 27 closed-unmerged
+**226 PRs** across **128 repos** — 125 merged, 74 open, 27 closed-unmerged
 
-By type: bug 96, performance 71, feature 22, test 15, docs 7, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 97, performance 71, feature 22, test 15, docs 7, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-21 | ical4j/ical4j | bug | open | [fix: apply BYDAY offsets that limit BYMONTHDAY or BYYEARDAY](https://github.com/ical4j/ical4j/pull/1033) · [notes](prs/ical4j/ical4j/1033/README.md) |
 | 2026-12-21 | Zaneham/Booth | bug | open | [triton: a reassigned tile replaces the old one](https://github.com/Zaneham/Booth/pull/243) · [notes](prs/Zaneham/Booth/243/README.md) |
 | 2026-12-21 | ical4j/ical4j | bug | open | [fix: find distant BYMONTHDAY and BYYEARDAY dates in sub-daily rules](https://github.com/ical4j/ical4j/pull/1031) · [notes](prs/ical4j/ical4j/1031/README.md) |
 | 2026-12-21 | erlang/otp | bug | open | [asn1: Fix decoding of binary encoded REALs](https://github.com/erlang/otp/pull/12478) · [notes](prs/erlang/otp/12478/README.md) |
