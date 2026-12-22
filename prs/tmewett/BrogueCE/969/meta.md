@@ -3,9 +3,9 @@
 - **Repo:** tmewett/BrogueCE (1520★)
 - **PR:** https://github.com/tmewett/BrogueCE/pull/969
 - **Type:** bug
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-10-30
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-05
 - **Issue:** tmewett/BrogueCE#959
 - **Diff:** +7 -5 in 2 files
 - **Languages:** C

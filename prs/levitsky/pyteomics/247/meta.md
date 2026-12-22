@@ -3,9 +3,9 @@
 - **Repo:** levitsky/pyteomics (164★)
 - **PR:** https://github.com/levitsky/pyteomics/pull/247
 - **Type:** bug
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-21
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-19
 - **Issue:** levitsky/pyteomics#245
 - **Diff:** +7 -1 in 2 files
 - **Languages:** Python

@@ -1,5 +1,5 @@
 # Fix #7010: Comment sections are slow and huge for users who can edit comments
-danbooru/danbooru · https://github.com/danbooru/danbooru/pull/7050 · performance · open · opened 2026-12-05
+danbooru/danbooru · https://github.com/danbooru/danbooru/pull/7050 · performance · closed-unmerged · opened 2026-12-05
 
 ## What we did
 Fetch the form on Edit via GET /comments/:id/edit.js (CSP nonce like related_tag.js); no-JS still links to the edit page.
@@ -14,4 +14,4 @@ Lazy loading removes the duplicated editors without changing the edit flow for u
 New functional test (fails without controller change); comments system tests via Playwright; manual check of popup close and Cancel/Edit.
 
 ## Outcome
-Open, awaiting review.
+Closed without merging on 2026-12-07.

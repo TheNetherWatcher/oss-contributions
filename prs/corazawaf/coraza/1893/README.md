@@ -1,5 +1,5 @@
 # fix(auditlog): attach a rule's error log once instead of per match
-corazawaf/coraza · https://github.com/corazawaf/coraza/pull/1893 · performance · open · opened 2026-12-05
+corazawaf/coraza · https://github.com/corazawaf/coraza/pull/1893 · performance · closed-unmerged · opened 2026-12-05
 
 ## What we did
 Attach ErrorLog() to the rule's first message only and call it once per rule.
@@ -14,4 +14,4 @@ ErrorLog() already lists every match, so one copy loses nothing; H-without-K out
 Throwaway benchmark with benchstat -count=5 on M4 Pro; new test fails on main with 3 copies; mage test passes.
 
 ## Outcome
-Open, awaiting review.
+Closed without merging on 2026-12-21.

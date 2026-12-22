@@ -1,4 +1,4 @@
-# AI SPAM
+# Fix mark-pinned not marking pinned issues
 
 - **Repo:** refined-github/refined-github (32452★)
 - **PR:** https://github.com/refined-github/refined-github/pull/10082
@@ -16,4 +16,4 @@ mark-pinned stopped highlighting pinned issues because GitHub now renders relati
 
 ## How
 
-Switches the selector from exact absolute href match to ends-with match on issueLink.pathname (href$=). Closed within seconds, titled 'AI SPAM'.
+Switches the selector from exact absolute href match to ends-with match on issueLink.pathname (href$=).

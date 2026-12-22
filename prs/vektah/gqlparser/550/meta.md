@@ -3,9 +3,9 @@
 - **Repo:** vektah/gqlparser (1.6k★)
 - **PR:** https://github.com/vektah/gqlparser/pull/550
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-12-10
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-10
 - **Issue:** -
 - **Diff:** +4 -4 in 1 file
 - **Languages:** Go

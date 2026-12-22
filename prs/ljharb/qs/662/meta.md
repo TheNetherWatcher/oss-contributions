@@ -3,9 +3,9 @@
 - **Repo:** ljharb/qs (8955★)
 - **PR:** https://github.com/ljharb/qs/pull/662
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-12-05
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-08
 - **Issue:** https://github.com/ljharb/qs/issues/648
 - **Diff:** +100 -3 in 2 files
 - **Languages:** JavaScript

@@ -3,9 +3,9 @@
 - **Repo:** samanhappy/mcphub (2928★)
 - **PR:** https://github.com/samanhappy/mcphub/pull/1940
 - **Type:** feature
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-12-21
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-22
 - **Issue:** samanhappy/mcphub#1823
 - **Diff:** +484 -25 in 11 files
 - **Languages:** TypeScript

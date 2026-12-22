@@ -11,4 +11,4 @@ Not self-sourced. User jaidan22 filed #10071 with the stack trace and a repro UR
 Some features attach the tooltip's host element asynchronously, so a disconnected node right after the microtask is legitimate. One extra frame covers that, and a node that never connects still throws, so real bugs are not hidden. The race can't be reproduced on demand in a real page. We posted a deterministic repro with a fake node whose connection flips on a timer. On `main` it threw the reported error. On the branch, an async insert succeeded, a never-connecting node still threw, and a destroyed action was a clean no-op. Fregante's remark that `requestAnimationFrame` alone may not be enough is a risk to this approach.
 
 ## Outcome
-Auto-closed by a bot within minutes as a suspected AI-generated PR, which asked for a screenshot or video before it would reopen. We replied with the repro above. No maintainer response or reopening is recorded.
+Closed without merging. A bot flagged it as a suspected AI-generated PR because it had no screenshot or video. We replied with the repro above, but it stayed closed.

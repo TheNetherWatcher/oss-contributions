@@ -3,9 +3,9 @@
 - **Repo:** josdejong/mathjs (15108★)
 - **PR:** https://github.com/josdejong/mathjs/pull/3830
 - **Type:** bug
-- **Status:** open
+- **Status:** closed-unmerged
 - **Opened:** 2026-11-21
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-10
 - **Issue:** josdejong/mathjs#3829
 - **Diff:** +6 -1 in 2 files
 - **Languages:** JavaScript

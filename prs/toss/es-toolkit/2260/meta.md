@@ -3,9 +3,9 @@
 - **Repo:** toss/es-toolkit (11409★)
 - **PR:** https://github.com/toss/es-toolkit/pull/2260
 - **Type:** bug
-- **Status:** open
+- **Status:** closed-unmerged
 - **Opened:** 2026-12-11
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-17
 - **Issue:** toss/es-toolkit#2259
 - **Diff:** +15 -2 in 4 files
 - **Languages:** TypeScript

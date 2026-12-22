@@ -2,9 +2,9 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**229 PRs** across **129 repos** — 125 merged, 77 open, 27 closed-unmerged
+**238 PRs** across **135 repos** — 140 merged, 65 open, 33 closed-unmerged
 
-By type: bug 98, performance 73, feature 22, test 15, docs 7, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 102, performance 76, feature 23, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
@@ -15,37 +15,37 @@ By type: bug 98, performance 73, feature 22, test 15, docs 7, ci-build 3, refact
 | 2026-12-21 | Zaneham/Booth | bug | open | [triton: a reassigned tile replaces the old one](https://github.com/Zaneham/Booth/pull/243) · [notes](prs/Zaneham/Booth/243/README.md) |
 | 2026-12-21 | ical4j/ical4j | bug | open | [fix: find distant BYMONTHDAY and BYYEARDAY dates in sub-daily rules](https://github.com/ical4j/ical4j/pull/1031) · [notes](prs/ical4j/ical4j/1031/README.md) |
 | 2026-12-21 | erlang/otp | bug | open | [asn1: Fix decoding of binary encoded REALs](https://github.com/erlang/otp/pull/12478) · [notes](prs/erlang/otp/12478/README.md) |
-| 2026-12-21 | mampfes/hacs_waste_collection_schedule | feature | open | [feat(source_shell): keep current year when only next year is offered](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8637) · [notes](prs/mampfes/hacs_waste_collection_schedule/8637/README.md) |
-| 2026-12-21 | samanhappy/mcphub | feature | open | [feat: reconcile userGroups in settings sync (#1823)](https://github.com/samanhappy/mcphub/pull/1940) · [notes](prs/samanhappy/mcphub/1940/README.md) |
+| 2026-12-21 | mampfes/hacs_waste_collection_schedule | feature | merged | [feat(source_shell): keep current year when only next year is offered](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8637) · [notes](prs/mampfes/hacs_waste_collection_schedule/8637/README.md) |
+| 2026-12-21 | samanhappy/mcphub | feature | merged | [feat: reconcile userGroups in settings sync (#1823)](https://github.com/samanhappy/mcphub/pull/1940) · [notes](prs/samanhappy/mcphub/1940/README.md) |
 | 2026-12-21 | johnkerl/miller | bug | open | [Don't add a trailing newline to folded fields in DCF input](https://github.com/johnkerl/miller/pull/2463) · [notes](prs/johnkerl/miller/2463/README.md) |
 | 2026-12-21 | johnkerl/miller | bug | open | [Keep the original text of dates and timestamps in YAML input](https://github.com/johnkerl/miller/pull/2460) · [notes](prs/johnkerl/miller/2460/README.md) |
 | 2026-12-22 | johnkerl/miller | bug | open | [`mlr step`: keep records in groups shorter than the `shift_lead` or `slwin` look-ahead](https://github.com/johnkerl/miller/pull/2458) · [notes](prs/johnkerl/miller/2458/README.md) |
 | 2026-12-19 | http-kit/http-kit | bug | open | [[fix] [#595] Stream lazy seq response bodies](https://github.com/http-kit/http-kit/pull/623) · [notes](prs/http-kit/http-kit/623/README.md) |
 | 2026-12-19 | olekukonko/tablewriter | bug | open | [fix(renderer): keep multi-line body cells in one row for HTML and Markdown](https://github.com/olekukonko/tablewriter/pull/419) · [notes](prs/olekukonko/tablewriter/419/README.md) |
-| 2026-12-11 | medialab/xan | performance | open | [Improving performance of xan from -f=json](https://github.com/medialab/xan/pull/1282) · [notes](prs/medialab/xan/1282/README.md) |
+| 2026-12-11 | medialab/xan | performance | closed-unmerged | [Improving performance of xan from -f=json](https://github.com/medialab/xan/pull/1282) · [notes](prs/medialab/xan/1282/README.md) |
 | 2026-12-11 | libssh2/libssh2 | performance | open | [transport: decrypt each packet chunk in one crypt() call](https://github.com/libssh2/libssh2/pull/2761) · [notes](prs/libssh2/libssh2/2761/README.md) |
-| 2026-12-11 | Python-Markdown/markdown | performance | open | [Fix quadratic time for inline tails in a paragraph with many elements](https://github.com/Python-Markdown/markdown/pull/1742) · [notes](prs/Python-Markdown/markdown/1742/README.md) |
-| 2026-12-11 | toss/es-toolkit | bug | open | [fix[compat/get, has, hasIn, unset, omit]: treat leading/trailing dots as deep paths](https://github.com/toss/es-toolkit/pull/2261) · [notes](prs/toss/es-toolkit/2261/README.md) |
-| 2026-12-11 | toss/es-toolkit | bug | open | [fix[percentile]: compute nearest rank without floating-point drift](https://github.com/toss/es-toolkit/pull/2260) · [notes](prs/toss/es-toolkit/2260/README.md) |
-| 2026-12-11 | TA-Lib/ta-lib | feature | open | [DISPARITY: Disparity Index (#698)](https://github.com/TA-Lib/ta-lib/pull/700) · [notes](prs/TA-Lib/ta-lib/700/README.md) |
+| 2026-12-11 | Python-Markdown/markdown | performance | merged | [Fix quadratic time for inline tails in a paragraph with many elements](https://github.com/Python-Markdown/markdown/pull/1742) · [notes](prs/Python-Markdown/markdown/1742/README.md) |
+| 2026-12-11 | toss/es-toolkit | bug | merged | [fix[compat/get, has, hasIn, unset, omit]: treat leading/trailing dots as deep paths](https://github.com/toss/es-toolkit/pull/2261) · [notes](prs/toss/es-toolkit/2261/README.md) |
+| 2026-12-11 | toss/es-toolkit | bug | closed-unmerged | [fix[percentile]: compute nearest rank without floating-point drift](https://github.com/toss/es-toolkit/pull/2260) · [notes](prs/toss/es-toolkit/2260/README.md) |
+| 2026-12-11 | TA-Lib/ta-lib | feature | closed-unmerged | [DISPARITY: Disparity Index (#698)](https://github.com/TA-Lib/ta-lib/pull/700) · [notes](prs/TA-Lib/ta-lib/700/README.md) |
 | 2026-12-11 | samber/lo | docs | open | [doc: Subset and Slice return a view, not a copy](https://github.com/samber/lo/pull/1106) · [notes](prs/samber/lo/1106/README.md) |
-| 2026-12-10 | gocarina/gocsv | performance | open | [Switch on reflect kind instead of boxing each field](https://github.com/gocarina/gocsv/pull/336) · [notes](prs/gocarina/gocsv/336/README.md) |
-| 2026-12-10 | vektah/gqlparser | performance | open | [validator: sort rules once instead of after every append](https://github.com/vektah/gqlparser/pull/550) · [notes](prs/vektah/gqlparser/550/README.md) |
+| 2026-12-10 | gocarina/gocsv | performance | merged | [Switch on reflect kind instead of boxing each field](https://github.com/gocarina/gocsv/pull/336) · [notes](prs/gocarina/gocsv/336/README.md) |
+| 2026-12-10 | vektah/gqlparser | performance | merged | [validator: sort rules once instead of after every append](https://github.com/vektah/gqlparser/pull/550) · [notes](prs/vektah/gqlparser/550/README.md) |
 | 2026-12-09 | uutils/coreutils | performance | open | [uucore: skip the locales dir for locales without a translation](https://github.com/uutils/coreutils/pull/17330) · [notes](prs/uutils/coreutils/17330/README.md) |
 | 2026-12-05 | mholt/PapaParse | performance | open | [Speed up unparse by skipping the quote escape and merging the quoting scans](https://github.com/mholt/PapaParse/pull/1217) · [notes](prs/mholt/PapaParse/1217/README.md) |
-| 2026-12-05 | danbooru/danbooru | performance | open | [Fix #7010: Comment sections are slow and huge for users who can edit comments](https://github.com/danbooru/danbooru/pull/7050) · [notes](prs/danbooru/danbooru/7050/README.md) |
-| 2026-12-05 | danbooru/danbooru | performance | open | [Fix #6972: `commentary:false` searches time out](https://github.com/danbooru/danbooru/pull/7049) · [notes](prs/danbooru/danbooru/7049/README.md) |
-| 2026-12-05 | go-ldap/ldap | performance | open | [perf: cut ParseDN allocations for DNs without escapes](https://github.com/go-ldap/ldap/pull/659) · [notes](prs/go-ldap/ldap/659/README.md) |
-| 2026-12-05 | corazawaf/coraza | performance | open | [fix(auditlog): attach a rule's error log once instead of per match](https://github.com/corazawaf/coraza/pull/1893) · [notes](prs/corazawaf/coraza/1893/README.md) |
-| 2026-12-05 | ljharb/qs | performance | open | [[Perf] `utils`: `encode`: copy the leading run of unreserved characters as-is](https://github.com/ljharb/qs/pull/662) · [notes](prs/ljharb/qs/662/README.md) |
-| 2026-12-05 | puzpuzpuz/xsync | performance | open | [Keep zero value RBMutex readers off the fast path](https://github.com/puzpuzpuz/xsync/pull/227) · [notes](prs/puzpuzpuz/xsync/227/README.md) |
+| 2026-12-05 | danbooru/danbooru | performance | closed-unmerged | [Fix #7010: Comment sections are slow and huge for users who can edit comments](https://github.com/danbooru/danbooru/pull/7050) · [notes](prs/danbooru/danbooru/7050/README.md) |
+| 2026-12-05 | danbooru/danbooru | performance | merged | [Fix #6972: `commentary:false` searches time out](https://github.com/danbooru/danbooru/pull/7049) · [notes](prs/danbooru/danbooru/7049/README.md) |
+| 2026-12-05 | go-ldap/ldap | performance | merged | [perf: cut ParseDN allocations for DNs without escapes](https://github.com/go-ldap/ldap/pull/659) · [notes](prs/go-ldap/ldap/659/README.md) |
+| 2026-12-05 | corazawaf/coraza | performance | closed-unmerged | [fix(auditlog): attach a rule's error log once instead of per match](https://github.com/corazawaf/coraza/pull/1893) · [notes](prs/corazawaf/coraza/1893/README.md) |
+| 2026-12-05 | ljharb/qs | performance | merged | [[Perf] `utils`: `encode`: copy the leading run of unreserved characters as-is](https://github.com/ljharb/qs/pull/662) · [notes](prs/ljharb/qs/662/README.md) |
+| 2026-12-05 | puzpuzpuz/xsync | performance | merged | [Keep zero value RBMutex readers off the fast path](https://github.com/puzpuzpuz/xsync/pull/227) · [notes](prs/puzpuzpuz/xsync/227/README.md) |
 | 2026-11-29 | SamsungLabs/LittleBit | bug | merged | [PPL eval: honor --batch_size, skip logits copy, sum token losses in fp32](https://github.com/SamsungLabs/LittleBit/pull/29) · [notes](prs/SamsungLabs/LittleBit/29/README.md) |
 | 2026-11-29 | SamsungLabs/LittleBit | performance | merged | [Fold scale vectors into the binary factors at inference load (up to 4.3x per layer on CUDA)](https://github.com/SamsungLabs/LittleBit/pull/28) · [notes](prs/SamsungLabs/LittleBit/28/README.md) |
 | 2026-11-28 | harttle/liquidjs | performance | merged | [perf(truncatewords): stop scanning once enough words are found](https://github.com/harttle/liquidjs/pull/1023) · [notes](prs/harttle/liquidjs/1023/README.md) |
 | 2026-11-28 | vega/vega | bug | merged | [fix: keep the cached output as the pulse source in kde, density, regression and loess](https://github.com/vega/vega/pull/4427) · [notes](prs/vega/vega/4427/README.md) |
 | 2026-11-28 | harttle/liquidjs | performance | merged | [perf(date): reuse Intl.DateTimeFormat for month and weekday names](https://github.com/harttle/liquidjs/pull/1022) · [notes](prs/harttle/liquidjs/1022/README.md) |
-| 2026-11-28 | oxynote/oxynote | bug | open | [fix(web): round percent unit values like other units](https://github.com/oxynote/oxynote/pull/527) · [notes](prs/oxynote/oxynote/527/README.md) |
-| 2026-11-27 | vslinko/obsidian-outliner | bug | open | [Let ArrowLeft leave a checkbox item's note line](https://github.com/vslinko/obsidian-outliner/pull/653) · [notes](prs/vslinko/obsidian-outliner/653/README.md) |
+| 2026-11-28 | oxynote/oxynote | bug | merged | [fix(web): round percent unit values like other units](https://github.com/oxynote/oxynote/pull/527) · [notes](prs/oxynote/oxynote/527/README.md) |
+| 2026-11-27 | vslinko/obsidian-outliner | bug | merged | [Let ArrowLeft leave a checkbox item's note line](https://github.com/vslinko/obsidian-outliner/pull/653) · [notes](prs/vslinko/obsidian-outliner/653/README.md) |
 | 2026-11-27 | Sequel-Ace/Sequel-Ace | bug | open | [#fixed Resolve ~ in SSH config Include lines](https://github.com/Sequel-Ace/Sequel-Ace/pull/2819) · [notes](prs/Sequel-Ace/Sequel-Ace/2819/README.md) |
 | 2026-11-27 | statamic/cms | performance | closed-unmerged | [[6.x] Fix global header :has() rule slowing down large publish forms](https://github.com/statamic/cms/pull/16093) · [notes](prs/statamic/cms/16093/README.md) |
 | 2026-11-27 | uutils/coreutils | performance | merged | [uucore: use embedded English locale without probing the locales dir](https://github.com/uutils/coreutils/pull/16907) · [notes](prs/uutils/coreutils/16907/README.md) |
@@ -63,7 +63,7 @@ By type: bug 98, performance 73, feature 22, test 15, docs 7, ci-build 3, refact
 | 2026-11-21 | gonum/gonum | other | open | [A+C: add Bharat Kaurav](https://github.com/gonum/gonum/pull/2142) · [notes](prs/gonum/gonum/2142/README.md) |
 | 2026-11-21 | gonum/gonum | bug | open | [stat: return last sample instead of panicking in weighted Quantile at p=1](https://github.com/gonum/gonum/pull/2141) · [notes](prs/gonum/gonum/2141/README.md) |
 | 2026-11-21 | josdejong/mathjs | performance | open | [perf: use Miller-Rabin for large bigints in isPrime](https://github.com/josdejong/mathjs/pull/3831) · [notes](prs/josdejong/mathjs/3831/README.md) |
-| 2026-11-21 | josdejong/mathjs | bug | open | [fix: use distinct Miller-Rabin bases for large BigNumbers in isPrime](https://github.com/josdejong/mathjs/pull/3830) · [notes](prs/josdejong/mathjs/3830/README.md) |
+| 2026-11-21 | josdejong/mathjs | bug | closed-unmerged | [fix: use distinct Miller-Rabin bases for large BigNumbers in isPrime](https://github.com/josdejong/mathjs/pull/3830) · [notes](prs/josdejong/mathjs/3830/README.md) |
 | 2026-11-21 | sympozium-ai/sympozium | feature | merged | [feat(ensemble): add cleanup policy to agentConfigs for scheduled runs](https://github.com/sympozium-ai/sympozium/pull/713) · [notes](prs/sympozium-ai/sympozium/713/README.md) |
 | 2026-11-21 | ClickHouse/clickhouse-go | performance | open | [perf(column): scan Array(String) into []string without reflection](https://github.com/ClickHouse/clickhouse-go/pull/2152) · [notes](prs/ClickHouse/clickhouse-go/2152/README.md) |
 | 2026-11-21 | ClickHouse/clickhouse-go | bug | open | [fix: stop HTTP compression settings after SET readonly = 1](https://github.com/ClickHouse/clickhouse-go/pull/2151) · [notes](prs/ClickHouse/clickhouse-go/2151/README.md) |
@@ -75,7 +75,7 @@ By type: bug 98, performance 73, feature 22, test 15, docs 7, ci-build 3, refact
 | 2026-11-21 | zerobrewhq/zerobrew | bug | merged | [fix(zb_io, zb_cli): keep migrating when a Homebrew formula was removed upstream](https://github.com/zerobrewhq/zerobrew/pull/505) · [notes](prs/zerobrewhq/zerobrew/505/README.md) |
 | 2026-11-21 | levitsky/pyteomics | bug | merged | [Respect fixed intercept b in linear_regression when a is not given](https://github.com/levitsky/pyteomics/pull/248) · [notes](prs/levitsky/pyteomics/248/README.md) |
 | 2026-11-21 | craffel/pretty-midi | bug | open | [Clamp semitones_to_pitch_bend to the MIDI pitch bend range](https://github.com/craffel/pretty-midi/pull/274) · [notes](prs/craffel/pretty-midi/274/README.md) |
-| 2026-11-21 | levitsky/pyteomics | bug | open | [Fix ZeroDivisionError in fdr() with correction=2 and no decoys](https://github.com/levitsky/pyteomics/pull/247) · [notes](prs/levitsky/pyteomics/247/README.md) |
+| 2026-11-21 | levitsky/pyteomics | bug | merged | [Fix ZeroDivisionError in fdr() with correction=2 and no decoys](https://github.com/levitsky/pyteomics/pull/247) · [notes](prs/levitsky/pyteomics/247/README.md) |
 | 2026-11-21 | SamsungLabs/LittleBit | bug | merged | [Fix split_dim_used, vectorize binary_unpacker, binarize legacy checkpoints at load](https://github.com/SamsungLabs/LittleBit/pull/27) · [notes](prs/SamsungLabs/LittleBit/27/README.md) |
 | 2026-11-18 | bitsandbytes-foundation/bitsandbytes | bug | open | [Fix CPU 4-bit dequantization for non-contiguous weight and absmax](https://github.com/bitsandbytes-foundation/bitsandbytes/pull/2149) · [notes](prs/bitsandbytes-foundation/bitsandbytes/2149/README.md) |
 | 2026-11-15 | huggingface/transformers | performance | merged | [Skip added-token trie scan when no token can match](https://github.com/huggingface/transformers/pull/50781) · [notes](prs/huggingface/transformers/50781/README.md) |
@@ -95,7 +95,7 @@ By type: bug 98, performance 73, feature 22, test 15, docs 7, ci-build 3, refact
 | 2026-11-07 | json5/json5 | performance | open | [perf: return plain strings directly in stringify](https://github.com/json5/json5/pull/420) · [notes](prs/json5/json5/420/README.md) |
 | 2026-11-07 | NaturalNode/natural | performance | open | [perf: avoid quadratic placeholder handling in SentenceTokenizer](https://github.com/NaturalNode/natural/pull/799) · [notes](prs/NaturalNode/natural/799/README.md) |
 | 2026-11-07 | craffel/pretty-midi | performance | merged | [Avoid quadratic distance matrix in pitch class transition matrix](https://github.com/craffel/pretty-midi/pull/271) · [notes](prs/craffel/pretty-midi/271/README.md) |
-| 2026-11-07 | jqlang/jq | performance | open | [Implement join/1 for arrays in C](https://github.com/jqlang/jq/pull/3720) · [notes](prs/jqlang/jq/3720/README.md) |
+| 2026-11-07 | jqlang/jq | performance | merged | [Implement join/1 for arrays in C](https://github.com/jqlang/jq/pull/3720) · [notes](prs/jqlang/jq/3720/README.md) |
 | 2026-11-07 | mitsuhiko/minijinja | performance | merged | [Speed up the title filter and string concatenation](https://github.com/mitsuhiko/minijinja/pull/1016) · [notes](prs/mitsuhiko/minijinja/1016/README.md) |
 | 2026-11-07 | gin-gonic/gin | performance | open | [perf(logger): build default log line without fmt.Sprintf](https://github.com/gin-gonic/gin/pull/4925) · [notes](prs/gin-gonic/gin/4925/README.md) |
 | 2026-11-06 | unicode-rs/unicode-segmentation | performance | merged | [Add an ASCII fast path to Graphemes::next](https://github.com/unicode-rs/unicode-segmentation/pull/191) · [notes](prs/unicode-rs/unicode-segmentation/191/README.md) |
@@ -139,7 +139,7 @@ By type: bug 98, performance 73, feature 22, test 15, docs 7, ci-build 3, refact
 | 2026-10-31 | pyannote/pyannote-core | performance | open | [perf: sweep-line Timeline.co_iter and Timeline.segmentation (~26x faster DER on long files)](https://github.com/pyannote/pyannote-core/pull/116) · [notes](prs/pyannote/pyannote-core/116/README.md) |
 | 2026-10-30 | jedib0t/go-pretty | bug | closed-unmerged | [text: format pre-epoch timestamps in time transformers](https://github.com/jedib0t/go-pretty/pull/444) · [notes](prs/jedib0t/go-pretty/444/README.md) |
 | 2026-10-30 | jedib0t/go-pretty | bug | merged | [progress: promote unit on rounding and handle negative values in FormatNumber](https://github.com/jedib0t/go-pretty/pull/443) · [notes](prs/jedib0t/go-pretty/443/README.md) |
-| 2026-10-30 | tmewett/BrogueCE | bug | open | [Drop a freed captive's item where it is beckoned or teleported to](https://github.com/tmewett/BrogueCE/pull/969) · [notes](prs/tmewett/BrogueCE/969/README.md) |
+| 2026-10-30 | tmewett/BrogueCE | bug | merged | [Drop a freed captive's item where it is beckoned or teleported to](https://github.com/tmewett/BrogueCE/pull/969) · [notes](prs/tmewett/BrogueCE/969/README.md) |
 | 2026-10-30 | sympozium-ai/sympozium | bug | merged | [fix(web): address MCP servers in their own namespace](https://github.com/sympozium-ai/sympozium/pull/696) · [notes](prs/sympozium-ai/sympozium/696/README.md) |
 | 2026-10-30 | The-PR-Agent/pr-agent | refactor | merged | [refactor(providers): share the get_languages percentage helper](https://github.com/The-PR-Agent/pr-agent/pull/4521) · [notes](prs/The-PR-Agent/pr-agent/4521/README.md) |
 | 2026-10-30 | The-PR-Agent/pr-agent | bug | merged | [fix(providers): validate suggestion line ranges in Gerrit, Gitea and CodeCommit](https://github.com/The-PR-Agent/pr-agent/pull/4520) · [notes](prs/The-PR-Agent/pr-agent/4520/README.md) |
@@ -216,8 +216,8 @@ By type: bug 98, performance 73, feature 22, test 15, docs 7, ci-build 3, refact
 | 2026-09-12 | Xoshbin/asyar | feature | merged | [feat(agents): add Copy Last Response action to the chat ⌘K palette](https://github.com/Xoshbin/asyar/pull/746) · [notes](prs/Xoshbin/asyar/746/README.md) |
 | 2026-09-12 | vllm-project/aibrix | ci-build | closed-unmerged | [[Misc] Use explicit Area field as primary source for area/* labels](https://github.com/vllm-project/aibrix/pull/2715) · [notes](prs/vllm-project/aibrix/2715/README.md) |
 | 2026-09-12 | OWASP/API-Security | docs | merged | [docs(it): translate GUIDs and authorization note for API1:2023](https://github.com/OWASP/API-Security/pull/172) · [notes](prs/OWASP/API-Security/172/README.md) |
-| 2026-09-12 | refined-github/refined-github | bug | closed-unmerged | [AI SPAM](https://github.com/refined-github/refined-github/pull/10083) · [notes](prs/refined-github/refined-github/10083/README.md) |
-| 2026-09-12 | refined-github/refined-github | bug | closed-unmerged | [AI SPAM](https://github.com/refined-github/refined-github/pull/10082) · [notes](prs/refined-github/refined-github/10082/README.md) |
+| 2026-09-12 | refined-github/refined-github | bug | closed-unmerged | [Fix portal "element was not added to the document in time" error](https://github.com/refined-github/refined-github/pull/10083) · [notes](prs/refined-github/refined-github/10083/README.md) |
+| 2026-09-12 | refined-github/refined-github | bug | closed-unmerged | [Fix mark-pinned not marking pinned issues](https://github.com/refined-github/refined-github/pull/10082) · [notes](prs/refined-github/refined-github/10082/README.md) |
 | 2026-09-12 | wemake-services/django-modern-rest | performance | closed-unmerged | [Cache negotiation header_value -> parser/renderer class resolution](https://github.com/wemake-services/django-modern-rest/pull/1470) · [notes](prs/wemake-services/django-modern-rest/1470/README.md) |
 | 2026-09-12 | mxsm/rocketmq-rust | docs | merged | [[ISSUE #10542]📝Make queue selector examples safe for empty queues and negative IDs](https://github.com/mxsm/rocketmq-rust/pull/10558) · [notes](prs/mxsm/rocketmq-rust/10558/README.md) |
 | 2026-09-12 | wemake-services/django-modern-rest | feature | closed-unmerged | [Support customizable schema generation parameters for pydantic and msgspec plugins](https://github.com/wemake-services/django-modern-rest/pull/1469) · [notes](prs/wemake-services/django-modern-rest/1469/README.md) |

@@ -3,9 +3,9 @@
 - **Repo:** go-ldap/ldap (2463★)
 - **PR:** https://github.com/go-ldap/ldap/pull/659
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-12-05
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-07
 - **Issue:** https://github.com/go-ldap/ldap/issues/652
 - **Diff:** +19 -2 in 2 files
 - **Languages:** Go

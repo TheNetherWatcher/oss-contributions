@@ -1,5 +1,5 @@
 # [Perf] `utils`: `encode`: copy the leading run of unreserved characters as-is
-ljharb/qs · https://github.com/ljharb/qs/pull/662 · performance · open · opened 2026-12-05
+ljharb/qs · https://github.com/ljharb/qs/pull/662 · performance · merged · opened 2026-12-05
 
 ## What we did
 Copy the leading [A-Za-z0-9_.-] run as-is (char loop up to 32 chars, regex beyond), early return when it is the whole string; rest goes through the existing loop.
@@ -14,4 +14,4 @@ Keeps every format's special cases (~*()) on the old path and leaves iso-8859-1 
 npm run benchmark in both orders plus an A/A run; equivalence tests for every ASCII char per format, long strings and a surrogate pair across the 1024 chunk boundary.
 
 ## Outcome
-Open, awaiting review.
+Merged on 2026-12-08.

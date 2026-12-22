@@ -3,9 +3,9 @@
 - **Repo:** medialab/xan (1.6k★)
 - **PR:** https://github.com/medialab/xan/pull/1282
 - **Type:** performance
-- **Status:** open
+- **Status:** closed-unmerged
 - **Opened:** 2026-12-11
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-11
 - **Issue:** -
 - **Diff:** +71 -29 in 4 files
 - **Languages:** Rust

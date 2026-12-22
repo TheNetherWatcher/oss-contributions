@@ -3,9 +3,9 @@
 - **Repo:** danbooru/danbooru (2953★)
 - **PR:** https://github.com/danbooru/danbooru/pull/7049
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-12-05
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-06
 - **Issue:** https://github.com/danbooru/danbooru/issues/6972
 - **Diff:** +1 -1 in 1 file
 - **Languages:** Ruby

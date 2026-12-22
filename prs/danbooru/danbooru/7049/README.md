@@ -1,5 +1,5 @@
 # Fix #6972: `commentary:false` searches time out
-danbooru/danbooru · https://github.com/danbooru/danbooru/pull/7049 · performance · open · opened 2026-12-05
+danbooru/danbooru · https://github.com/danbooru/danbooru/pull/7049 · performance · merged · opened 2026-12-05
 
 ## What we did
 Use NOT EXISTS on undeleted commentaries, the same query -has:commentary uses.
@@ -14,4 +14,4 @@ NOT NULL columns and one commentary per post make the two predicates equivalent,
 20k-post equivalence check (symmetric difference 0) and 2M-post timings.
 
 ## Outcome
-Open, awaiting review.
+Merged on 2026-12-06.

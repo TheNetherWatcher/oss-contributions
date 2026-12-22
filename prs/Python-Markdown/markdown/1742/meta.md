@@ -3,9 +3,9 @@
 - **Repo:** Python-Markdown/markdown (4.3k★)
 - **PR:** https://github.com/Python-Markdown/markdown/pull/1742
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-12-11
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-21
 - **Issue:** -
 - **Diff:** +14 -2 in 3 files
 - **Languages:** Python

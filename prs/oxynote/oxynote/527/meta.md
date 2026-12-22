@@ -3,9 +3,9 @@
 - **Repo:** oxynote/oxynote (708★)
 - **PR:** https://github.com/oxynote/oxynote/pull/527
 - **Type:** bug
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-28
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-18
 - **Issue:** https://github.com/oxynote/oxynote/issues/519
 - **Diff:** +25 -2 in 2 files
 - **Languages:** TypeScript

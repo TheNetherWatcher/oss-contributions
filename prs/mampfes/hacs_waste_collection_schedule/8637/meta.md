@@ -3,9 +3,9 @@
 - **Repo:** mampfes/hacs_waste_collection_schedule (2384★)
 - **PR:** https://github.com/mampfes/hacs_waste_collection_schedule/pull/8637
 - **Type:** feature
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-12-21
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-21
 - **Issue:** mampfes/hacs_waste_collection_schedule#8401
 - **Diff:** +189 -1 in 5 files
 - **Languages:** Python

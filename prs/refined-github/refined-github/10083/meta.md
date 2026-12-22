@@ -1,4 +1,4 @@
-# AI SPAM
+# Fix portal "element was not added to the document in time" error
 
 - **Repo:** refined-github/refined-github (32452★)
 - **PR:** https://github.com/refined-github/refined-github/pull/10083
@@ -12,7 +12,7 @@
 
 ## What
 
-The portal action behind tool-tip threw 'element was not added to the document in time' when the node was attached asynchronously. Closed unmerged (maintainers labelled it AI spam).
+The portal action behind tool-tip threw 'element was not added to the document in time' when the node was attached asynchronously.
 
 ## How
 

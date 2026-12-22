@@ -3,9 +3,9 @@
 - **Repo:** corazawaf/coraza (4083★)
 - **PR:** https://github.com/corazawaf/coraza/pull/1893
 - **Type:** performance
-- **Status:** open
+- **Status:** closed-unmerged
 - **Opened:** 2026-12-05
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-21
 - **Issue:** https://github.com/corazawaf/coraza/issues/1892
 - **Diff:** +71 -97 in 2 files
 - **Languages:** Go

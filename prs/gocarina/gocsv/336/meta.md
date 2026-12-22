@@ -3,9 +3,9 @@
 - **Repo:** gocarina/gocsv (2.1k★)
 - **PR:** https://github.com/gocarina/gocsv/pull/336
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-12-10
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-12
 - **Issue:** -
 - **Diff:** +23 -13 in 1 file
 - **Languages:** Go

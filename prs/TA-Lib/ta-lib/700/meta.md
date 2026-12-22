@@ -3,9 +3,9 @@
 - **Repo:** TA-Lib/ta-lib (1.8k★)
 - **PR:** https://github.com/TA-Lib/ta-lib/pull/700
 - **Type:** feature
-- **Status:** open
+- **Status:** closed-unmerged
 - **Opened:** 2026-12-11
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-12
 - **Issue:** https://github.com/TA-Lib/ta-lib/issues/698
 - **Diff:** +22761 -11527 in 80 files (mostly generated)
 - **Languages:** C, Rust, YAML, Markdown

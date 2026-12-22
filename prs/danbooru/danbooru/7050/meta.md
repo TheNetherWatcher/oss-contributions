@@ -3,9 +3,9 @@
 - **Repo:** danbooru/danbooru (2953★)
 - **PR:** https://github.com/danbooru/danbooru/pull/7050
 - **Type:** performance
-- **Status:** open
+- **Status:** closed-unmerged
 - **Opened:** 2026-12-05
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-07
 - **Issue:** https://github.com/danbooru/danbooru/issues/7010
 - **Diff:** +25 -6 in 5 files
 - **Languages:** Ruby, ERB, JavaScript

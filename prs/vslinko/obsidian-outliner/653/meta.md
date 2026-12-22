@@ -3,9 +3,9 @@
 - **Repo:** vslinko/obsidian-outliner (1379★)
 - **PR:** https://github.com/vslinko/obsidian-outliner/pull/653
 - **Type:** bug
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-27
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-13
 - **Issue:** https://github.com/vslinko/obsidian-outliner/issues/624
 - **Diff:** small, 3 files
 - **Languages:** TypeScript

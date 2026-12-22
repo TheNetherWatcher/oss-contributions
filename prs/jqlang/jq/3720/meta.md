@@ -3,9 +3,9 @@
 - **Repo:** jqlang/jq (36053★)
 - **PR:** https://github.com/jqlang/jq/pull/3720
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-07
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-09
 - **Issue:** -
 - **Diff:** +34 -2 in 3 files
 - **Languages:** C,jq,test

@@ -3,9 +3,9 @@
 - **Repo:** puzpuzpuz/xsync (1740★)
 - **PR:** https://github.com/puzpuzpuz/xsync/pull/227
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-12-05
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-06
 - **Issue:** https://github.com/puzpuzpuz/xsync/issues/225
 - **Diff:** +70 -4 in 3 files
 - **Languages:** Go
