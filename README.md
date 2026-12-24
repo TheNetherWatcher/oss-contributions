@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**241 PRs** across **138 repos** — 140 merged, 68 open, 33 closed-unmerged
+**242 PRs** across **138 repos** — 140 merged, 69 open, 33 closed-unmerged
 
-By type: bug 105, performance 76, feature 23, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 106, performance 76, feature 23, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-24 | asticode/go-astisub | bug | open | [srt, ssa, webvtt: return scanner errors](https://github.com/asticode/go-astisub/pull/174) · [notes](prs/asticode/go-astisub/174/README.md) |
 | 2026-12-24 | tafia/calamine | bug | open | [ods: skip images and shapes when reading cell text](https://github.com/tafia/calamine/pull/890) · [notes](prs/tafia/calamine/890/README.md) |
 | 2026-12-24 | ical-org/ical.net | bug | open | [Fix: Keep the URI scheme of ORGANIZER and ATTENDEE values](https://github.com/ical-org/ical.net/pull/1069) · [notes](prs/ical-org/ical.net/1069/README.md) |
 | 2026-12-24 | asticode/go-astisub | bug | open | [scanner: keep \r\n together when it spans two reads](https://github.com/asticode/go-astisub/pull/173) · [notes](prs/asticode/go-astisub/173/README.md) |
