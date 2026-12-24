@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**258 PRs** across **145 repos** — 140 merged, 85 open, 33 closed-unmerged
+**259 PRs** across **146 repos** — 140 merged, 86 open, 33 closed-unmerged
 
-By type: bug 113, performance 85, feature 23, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 113, performance 86, feature 23, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-24 | avahi/avahi | performance | open | [Limit the history and suppressed jobs that incoming packets create](https://github.com/avahi/avahi/pull/1046) · [notes](prs/avahi/avahi/1046/README.md) |
 | 2026-12-24 | runkids/skillshare | performance | open | [fix(audit): read each metadata file once per run](https://github.com/runkids/skillshare/pull/2098) · [notes](prs/runkids/skillshare/2098/README.md) |
 | 2026-12-24 | MIT-LCP/wfdb-python | performance | open | [Use less memory to write format 212](https://github.com/MIT-LCP/wfdb-python/pull/1036) · [notes](prs/MIT-LCP/wfdb-python/1036/README.md) |
 | 2026-12-24 | MIT-LCP/wfdb-python | performance | open | [Vectorize the search for flat peaks in find_peaks](https://github.com/MIT-LCP/wfdb-python/pull/1035) · [notes](prs/MIT-LCP/wfdb-python/1035/README.md) |
