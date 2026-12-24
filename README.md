@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**246 PRs** across **140 repos** — 140 merged, 73 open, 33 closed-unmerged
+**247 PRs** across **141 repos** — 140 merged, 74 open, 33 closed-unmerged
 
-By type: bug 110, performance 76, feature 23, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 111, performance 76, feature 23, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-24 | RubyMoney/monetize | bug | open | [Parse amounts with a Unicode minus sign as negative](https://github.com/RubyMoney/monetize/pull/206) · [notes](prs/RubyMoney/monetize/206/README.md) |
 | 2026-12-24 | repowise-dev/repowise | bug | open | [fix(ingestion): resolve imports of a package that is the repository root](https://github.com/repowise-dev/repowise/pull/8208) · [notes](prs/repowise-dev/repowise/8208/README.md) |
 | 2026-12-24 | dhatim/fastexcel | bug | open | [Fix reading formats without a styles part or with differential formats](https://github.com/dhatim/fastexcel/pull/671) · [notes](prs/dhatim/fastexcel/671/README.md) |
 | 2026-12-24 | zio/zio | bug | open | [Fix ZPool hangs after an item's finalizer has ended](https://github.com/zio/zio/pull/11855) · [notes](prs/zio/zio/11855/README.md) |
