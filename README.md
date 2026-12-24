@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**255 PRs** across **144 repos** — 140 merged, 82 open, 33 closed-unmerged
+**256 PRs** across **144 repos** — 140 merged, 83 open, 33 closed-unmerged
 
-By type: bug 113, performance 82, feature 23, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 113, performance 83, feature 23, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-24 | MIT-LCP/wfdb-python | performance | open | [Vectorize the search for flat peaks in find_peaks](https://github.com/MIT-LCP/wfdb-python/pull/1035) · [notes](prs/MIT-LCP/wfdb-python/1035/README.md) |
 | 2026-12-24 | MIT-LCP/wfdb-python | performance | open | [Vectorize the averaging loop in sigavg](https://github.com/MIT-LCP/wfdb-python/pull/1034) · [notes](prs/MIT-LCP/wfdb-python/1034/README.md) |
 | 2026-12-24 | MIT-LCP/wfdb-python | performance | open | [Look up header field specs in dictionaries](https://github.com/MIT-LCP/wfdb-python/pull/1033) · [notes](prs/MIT-LCP/wfdb-python/1033/README.md) |
 | 2026-12-24 | RDFLib/rdflib | performance | open | [perf: build RDF/XML XMLLiterals once instead of once per child](https://github.com/RDFLib/rdflib/pull/3938) · [notes](prs/RDFLib/rdflib/3938/README.md) |
