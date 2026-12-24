@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**243 PRs** across **138 repos** — 140 merged, 70 open, 33 closed-unmerged
+**244 PRs** across **139 repos** — 140 merged, 71 open, 33 closed-unmerged
 
-By type: bug 107, performance 76, feature 23, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 108, performance 76, feature 23, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-24 | zio/zio | bug | open | [Fix ZPool hangs after an item's finalizer has ended](https://github.com/zio/zio/pull/11855) · [notes](prs/zio/zio/11855/README.md) |
 | 2026-12-24 | erlang/otp | bug | open | [asn1: Fix PER extension additions that follow a group](https://github.com/erlang/otp/pull/12497) · [notes](prs/erlang/otp/12497/README.md) |
 | 2026-12-24 | asticode/go-astisub | bug | open | [srt, ssa, webvtt: return scanner errors](https://github.com/asticode/go-astisub/pull/174) · [notes](prs/asticode/go-astisub/174/README.md) |
 | 2026-12-24 | tafia/calamine | bug | open | [ods: skip images and shapes when reading cell text](https://github.com/tafia/calamine/pull/890) · [notes](prs/tafia/calamine/890/README.md) |
