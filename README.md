@@ -1,6 +1,6 @@
 # Open-source contributions
 
-One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
+Pull requests I've opened in public open-source projects. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
 **260 PRs** across **147 repos** — 140 merged, 87 open, 33 closed-unmerged
 
