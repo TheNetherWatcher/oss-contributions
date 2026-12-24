@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**238 PRs** across **135 repos** — 140 merged, 65 open, 33 closed-unmerged
+**239 PRs** across **136 repos** — 140 merged, 66 open, 33 closed-unmerged
 
-By type: bug 102, performance 76, feature 23, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 103, performance 76, feature 23, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-24 | asticode/go-astisub | bug | open | [scanner: keep \r\n together when it spans two reads](https://github.com/asticode/go-astisub/pull/173) · [notes](prs/asticode/go-astisub/173/README.md) |
 | 2026-12-22 | jj-vcs/jj | performance | open | [diff: find unchanged lines in O(n log n) time](https://github.com/jj-vcs/jj/pull/11000) · [notes](prs/jj-vcs/jj/11000/README.md) |
 | 2026-12-21 | danbooru/danbooru | bug | open | [Fix #7205: Banning or unbanning an artist edits every post during the request, inside one transaction](https://github.com/danbooru/danbooru/pull/7370) · [notes](prs/danbooru/danbooru/7370/README.md) |
 | 2026-12-21 | danbooru/danbooru | performance | open | [Fix #7213: Every API request writes to the API key's row twice](https://github.com/danbooru/danbooru/pull/7369) · [notes](prs/danbooru/danbooru/7369/README.md) |
