@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**251 PRs** across **143 repos** — 140 merged, 78 open, 33 closed-unmerged
+**252 PRs** across **144 repos** — 140 merged, 79 open, 33 closed-unmerged
 
-By type: bug 113, performance 78, feature 23, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 113, performance 79, feature 23, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-24 | RDFLib/rdflib | performance | open | [perf: read long N-Triples and N-Quads lines in linear time](https://github.com/RDFLib/rdflib/pull/3937) · [notes](prs/RDFLib/rdflib/3937/README.md) |
 | 2026-12-24 | openfga/openfga | performance | open | [fix(postgres): read by a list of users unprepared to avoid a slow generic plan](https://github.com/openfga/openfga/pull/3513) · [notes](prs/openfga/openfga/3513/README.md) |
 | 2026-12-24 | srod/node-minify | performance | open | [perf(jsonminify): replace jsonminify with a linear-time minifier](https://github.com/srod/node-minify/pull/3027) · [notes](prs/srod/node-minify/3027/README.md) |
 | 2026-12-24 | MIT-LCP/wfdb-python | bug | open | [Skip every unused channel when reading .tff headers](https://github.com/MIT-LCP/wfdb-python/pull/1032) · [notes](prs/MIT-LCP/wfdb-python/1032/README.md) |
