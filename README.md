@@ -2,12 +2,13 @@
 
 One commit per pull request I've opened in public open-source projects, oldest first. Each commit message carries the repo, type, status, what the change does and how. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**249 PRs** across **141 repos** — 140 merged, 76 open, 33 closed-unmerged
+**250 PRs** across **142 repos** — 140 merged, 77 open, 33 closed-unmerged
 
-By type: bug 113, performance 76, feature 23, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 113, performance 77, feature 23, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-24 | srod/node-minify | performance | open | [perf(jsonminify): replace jsonminify with a linear-time minifier](https://github.com/srod/node-minify/pull/3027) · [notes](prs/srod/node-minify/3027/README.md) |
 | 2026-12-24 | MIT-LCP/wfdb-python | bug | open | [Skip every unused channel when reading .tff headers](https://github.com/MIT-LCP/wfdb-python/pull/1032) · [notes](prs/MIT-LCP/wfdb-python/1032/README.md) |
 | 2026-12-24 | MIT-LCP/wfdb-python | bug | open | [Fit the physical range in the EDF header fields](https://github.com/MIT-LCP/wfdb-python/pull/1031) · [notes](prs/MIT-LCP/wfdb-python/1031/README.md) |
 | 2026-12-24 | RubyMoney/monetize | bug | open | [Parse amounts with a Unicode minus sign as negative](https://github.com/RubyMoney/monetize/pull/206) · [notes](prs/RubyMoney/monetize/206/README.md) |
