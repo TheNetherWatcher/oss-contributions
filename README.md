@@ -2,12 +2,13 @@
 
 Pull requests I've opened in public open-source projects. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**260 PRs** across **147 repos** — 151 merged, 72 open, 37 closed-unmerged
+**261 PRs** across **147 repos** — 151 merged, 73 open, 37 closed-unmerged
 
-By type: bug 113, performance 86, feature 24, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 113, performance 86, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-25 | MIT-LCP/wfdb-python | feature | open | [Add average_beats to average waveforms around annotations](https://github.com/MIT-LCP/wfdb-python/pull/1043) · [notes](prs/MIT-LCP/wfdb-python/1043/README.md) |
 | 2026-12-24 | optiland/optiland | feature | closed-unmerged | [feat(rays): aim at the center of an offset stop aperture](https://github.com/optiland/optiland/pull/1479) · [notes](prs/optiland/optiland/1479/README.md) |
 | 2026-12-24 | avahi/avahi | performance | closed-unmerged | [Limit the history and suppressed jobs that incoming packets create](https://github.com/avahi/avahi/pull/1046) · [notes](prs/avahi/avahi/1046/README.md) |
 | 2026-12-24 | runkids/skillshare | performance | merged | [fix(audit): read each metadata file once per run](https://github.com/runkids/skillshare/pull/2098) · [notes](prs/runkids/skillshare/2098/README.md) |
