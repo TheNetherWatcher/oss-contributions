@@ -2,12 +2,13 @@
 
 Pull requests I've opened in public open-source projects. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**283 PRs** across **165 repos** — 151 merged, 95 open, 37 closed-unmerged
+**284 PRs** across **166 repos** — 151 merged, 96 open, 37 closed-unmerged
 
-By type: bug 126, performance 95, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 127, performance 95, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-25 | opengrep/opengrep | bug | open | [rules: an unknown option is skipped with a warning](https://github.com/opengrep/opengrep/pull/1032) · [notes](prs/opengrep/opengrep/1032/README.md) |
 | 2026-12-25 | carp-lang/Carp | bug | open | [fix(memory): keep errors and deleters inside array literals](https://github.com/carp-lang/Carp/pull/1639) · [notes](prs/carp-lang/Carp/1639/README.md) |
 | 2026-12-25 | thephpleague/html-to-markdown | bug | open | [Fix code blocks at the start of a list item gaining spaces](https://github.com/thephpleague/html-to-markdown/pull/315) · [notes](prs/thephpleague/html-to-markdown/315/README.md) |
 | 2026-12-25 | UglyToad/PdfPig | bug | open | [Handle vertical points in OrientedBoundingBox](https://github.com/UglyToad/PdfPig/pull/1594) · [notes](prs/UglyToad/PdfPig/1594/README.md) |
