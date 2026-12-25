@@ -2,12 +2,13 @@
 
 Pull requests I've opened in public open-source projects. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**265 PRs** across **150 repos** — 151 merged, 77 open, 37 closed-unmerged
+**266 PRs** across **151 repos** — 151 merged, 78 open, 37 closed-unmerged
 
-By type: bug 114, performance 89, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 114, performance 90, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-25 | philss/floki | performance | open | [Fix quadratic matching of position pseudo-classes](https://github.com/philss/floki/pull/735) · [notes](prs/philss/floki/735/README.md) |
 | 2026-12-25 | rubyzip/rubyzip | bug | open | [Leave times that do not fit out of the UT extra field](https://github.com/rubyzip/rubyzip/pull/714) · [notes](prs/rubyzip/rubyzip/714/README.md) |
 | 2026-12-25 | cytoscape/cytoscape.js | performance | open | [Speed up eles.tarjanStronglyConnected() on graphs with many components (#3677)](https://github.com/cytoscape/cytoscape.js/pull/3678) · [notes](prs/cytoscape/cytoscape.js/3678/README.md) |
 | 2026-12-25 | mozman/ezdxf | performance | open | [Speed up MeshBuilder.separate_meshes() for many parts](https://github.com/mozman/ezdxf/pull/1573) · [notes](prs/mozman/ezdxf/1573/README.md) |
