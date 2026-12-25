@@ -2,12 +2,13 @@
 
 Pull requests I've opened in public open-source projects. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**281 PRs** across **163 repos** — 151 merged, 93 open, 37 closed-unmerged
+**282 PRs** across **164 repos** — 151 merged, 94 open, 37 closed-unmerged
 
-By type: bug 124, performance 95, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 125, performance 95, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-25 | thephpleague/html-to-markdown | bug | open | [Fix code blocks at the start of a list item gaining spaces](https://github.com/thephpleague/html-to-markdown/pull/315) · [notes](prs/thephpleague/html-to-markdown/315/README.md) |
 | 2026-12-25 | UglyToad/PdfPig | bug | open | [Handle vertical points in OrientedBoundingBox](https://github.com/UglyToad/PdfPig/pull/1594) · [notes](prs/UglyToad/PdfPig/1594/README.md) |
 | 2026-12-25 | UglyToad/PdfPig | bug | open | [Find the intersection of a line with a straight Bezier curve](https://github.com/UglyToad/PdfPig/pull/1593) · [notes](prs/UglyToad/PdfPig/1593/README.md) |
 | 2026-12-25 | weblyzard/inscriptis | bug | open | [Align the text of centred table cells like their annotations](https://github.com/weblyzard/inscriptis/pull/173) · [notes](prs/weblyzard/inscriptis/173/README.md) |
