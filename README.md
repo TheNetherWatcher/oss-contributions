@@ -2,12 +2,13 @@
 
 Pull requests I've opened in public open-source projects. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**274 PRs** across **157 repos** — 151 merged, 86 open, 37 closed-unmerged
+**275 PRs** across **158 repos** — 151 merged, 87 open, 37 closed-unmerged
 
-By type: bug 120, performance 92, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 121, performance 92, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-25 | caxlsx/caxlsx | bug | open | [Fix row_style for rows shorter than the longest one, and speed it up](https://github.com/caxlsx/caxlsx/pull/567) · [notes](prs/caxlsx/caxlsx/567/README.md) |
 | 2026-12-25 | antchfx/xpath | performance | open | [Fix quadratic sorting of nodes in document order](https://github.com/antchfx/xpath/pull/217) · [notes](prs/antchfx/xpath/217/README.md) |
 | 2026-12-25 | antchfx/xpath | performance | open | [Cache the size of the child axis for last()](https://github.com/antchfx/xpath/pull/216) · [notes](prs/antchfx/xpath/216/README.md) |
 | 2026-12-25 | mikedh/trimesh | bug | open | [Apply SVG skewX and skewY transforms](https://github.com/mikedh/trimesh/pull/2807) · [notes](prs/mikedh/trimesh/2807/README.md) |
