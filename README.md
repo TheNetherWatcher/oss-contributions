@@ -2,12 +2,13 @@
 
 Pull requests I've opened in public open-source projects. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**279 PRs** across **162 repos** — 151 merged, 91 open, 37 closed-unmerged
+**280 PRs** across **163 repos** — 151 merged, 92 open, 37 closed-unmerged
 
-By type: bug 122, performance 95, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 123, performance 95, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-25 | UglyToad/PdfPig | bug | open | [Find the intersection of a line with a straight Bezier curve](https://github.com/UglyToad/PdfPig/pull/1593) · [notes](prs/UglyToad/PdfPig/1593/README.md) |
 | 2026-12-25 | weblyzard/inscriptis | bug | open | [Align the text of centred table cells like their annotations](https://github.com/weblyzard/inscriptis/pull/173) · [notes](prs/weblyzard/inscriptis/173/README.md) |
 | 2026-12-25 | Eyevinn/mp4ff | performance | open | [fix(mp4): get sample durations in linear time in GetSampleData](https://github.com/Eyevinn/mp4ff/pull/770) · [notes](prs/Eyevinn/mp4ff/770/README.md) |
 | 2026-12-25 | J-F-Liu/lopdf | performance | open | [perf: delete outlines with one traversal of the document](https://github.com/J-F-Liu/lopdf/pull/739) · [notes](prs/J-F-Liu/lopdf/739/README.md) |
