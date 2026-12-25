@@ -2,12 +2,13 @@
 
 Pull requests I've opened in public open-source projects. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**270 PRs** across **155 repos** — 151 merged, 82 open, 37 closed-unmerged
+**271 PRs** across **155 repos** — 151 merged, 83 open, 37 closed-unmerged
 
-By type: bug 118, performance 90, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 119, performance 90, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-25 | joernio/joern | bug | open | [[querydb] Fix false results of the Java certificate check query](https://github.com/joernio/joern/pull/6698) · [notes](prs/joernio/joern/6698/README.md) |
 | 2026-12-25 | joernio/joern | bug | open | [[querydb] Match Runtime.exec calls in the Java call-to-exec query](https://github.com/joernio/joern/pull/6697) · [notes](prs/joernio/joern/6697/README.md) |
 | 2026-12-25 | scopt/scopt | bug | open | [Do not use the fallback when a repeated option was given](https://github.com/scopt/scopt/pull/379) · [notes](prs/scopt/scopt/379/README.md) |
 | 2026-12-25 | thephpleague/commonmark | bug | open | [Remove a fixed indentation from the lines of a footnote](https://github.com/thephpleague/commonmark/pull/1253) · [notes](prs/thephpleague/commonmark/1253/README.md) |
