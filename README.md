@@ -2,12 +2,13 @@
 
 Pull requests I've opened in public open-source projects. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**263 PRs** across **148 repos** — 151 merged, 75 open, 37 closed-unmerged
+**264 PRs** across **149 repos** — 151 merged, 76 open, 37 closed-unmerged
 
-By type: bug 113, performance 88, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 113, performance 89, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-25 | cytoscape/cytoscape.js | performance | open | [Speed up eles.tarjanStronglyConnected() on graphs with many components (#3677)](https://github.com/cytoscape/cytoscape.js/pull/3678) · [notes](prs/cytoscape/cytoscape.js/3678/README.md) |
 | 2026-12-25 | mozman/ezdxf | performance | open | [Speed up MeshBuilder.separate_meshes() for many parts](https://github.com/mozman/ezdxf/pull/1573) · [notes](prs/mozman/ezdxf/1573/README.md) |
 | 2026-12-25 | mozman/ezdxf | performance | open | [Speed up the SAT and SAB export of large ACIS bodies](https://github.com/mozman/ezdxf/pull/1572) · [notes](prs/mozman/ezdxf/1572/README.md) |
 | 2026-12-25 | MIT-LCP/wfdb-python | feature | open | [Add average_beats to average waveforms around annotations](https://github.com/MIT-LCP/wfdb-python/pull/1043) · [notes](prs/MIT-LCP/wfdb-python/1043/README.md) |
