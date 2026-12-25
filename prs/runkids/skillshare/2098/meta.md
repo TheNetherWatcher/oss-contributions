@@ -3,9 +3,9 @@
 - **Repo:** runkids/skillshare (3832★)
 - **PR:** https://github.com/runkids/skillshare/pull/2098
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-12-24
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-25
 - **Issue:** #2008
 - **Diff:** +172 -32 in 8 files
 - **Languages:** Go

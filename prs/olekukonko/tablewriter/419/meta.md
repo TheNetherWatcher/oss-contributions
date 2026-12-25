@@ -3,9 +3,9 @@
 - **Repo:** olekukonko/tablewriter (4832★)
 - **PR:** https://github.com/olekukonko/tablewriter/pull/419
 - **Type:** bug
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-12-19
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-23
 - **Issue:** olekukonko/tablewriter#418
 - **Diff:** +165 -22 in 4 files
 - **Languages:** Go

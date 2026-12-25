@@ -3,9 +3,9 @@
 - **Repo:** MIT-LCP/wfdb-python (869★)
 - **PR:** https://github.com/MIT-LCP/wfdb-python/pull/1036
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-12-24
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-24
 - **Issue:** -
 - **Diff:** +16 -16 in 2 files
 - **Languages:** Python

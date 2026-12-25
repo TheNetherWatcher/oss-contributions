@@ -2,25 +2,25 @@
 
 Pull requests I've opened in public open-source projects. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**260 PRs** across **147 repos** — 140 merged, 87 open, 33 closed-unmerged
+**260 PRs** across **147 repos** — 151 merged, 72 open, 37 closed-unmerged
 
 By type: bug 113, performance 86, feature 24, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
-| 2026-12-24 | optiland/optiland | feature | open | [feat(rays): aim at the center of an offset stop aperture](https://github.com/optiland/optiland/pull/1479) · [notes](prs/optiland/optiland/1479/README.md) |
-| 2026-12-24 | avahi/avahi | performance | open | [Limit the history and suppressed jobs that incoming packets create](https://github.com/avahi/avahi/pull/1046) · [notes](prs/avahi/avahi/1046/README.md) |
-| 2026-12-24 | runkids/skillshare | performance | open | [fix(audit): read each metadata file once per run](https://github.com/runkids/skillshare/pull/2098) · [notes](prs/runkids/skillshare/2098/README.md) |
-| 2026-12-24 | MIT-LCP/wfdb-python | performance | open | [Use less memory to write format 212](https://github.com/MIT-LCP/wfdb-python/pull/1036) · [notes](prs/MIT-LCP/wfdb-python/1036/README.md) |
-| 2026-12-24 | MIT-LCP/wfdb-python | performance | open | [Vectorize the search for flat peaks in find_peaks](https://github.com/MIT-LCP/wfdb-python/pull/1035) · [notes](prs/MIT-LCP/wfdb-python/1035/README.md) |
-| 2026-12-24 | MIT-LCP/wfdb-python | performance | open | [Vectorize the averaging loop in sigavg](https://github.com/MIT-LCP/wfdb-python/pull/1034) · [notes](prs/MIT-LCP/wfdb-python/1034/README.md) |
-| 2026-12-24 | MIT-LCP/wfdb-python | performance | open | [Look up header field specs in dictionaries](https://github.com/MIT-LCP/wfdb-python/pull/1033) · [notes](prs/MIT-LCP/wfdb-python/1033/README.md) |
+| 2026-12-24 | optiland/optiland | feature | closed-unmerged | [feat(rays): aim at the center of an offset stop aperture](https://github.com/optiland/optiland/pull/1479) · [notes](prs/optiland/optiland/1479/README.md) |
+| 2026-12-24 | avahi/avahi | performance | closed-unmerged | [Limit the history and suppressed jobs that incoming packets create](https://github.com/avahi/avahi/pull/1046) · [notes](prs/avahi/avahi/1046/README.md) |
+| 2026-12-24 | runkids/skillshare | performance | merged | [fix(audit): read each metadata file once per run](https://github.com/runkids/skillshare/pull/2098) · [notes](prs/runkids/skillshare/2098/README.md) |
+| 2026-12-24 | MIT-LCP/wfdb-python | performance | merged | [Use less memory to write format 212](https://github.com/MIT-LCP/wfdb-python/pull/1036) · [notes](prs/MIT-LCP/wfdb-python/1036/README.md) |
+| 2026-12-24 | MIT-LCP/wfdb-python | performance | merged | [Vectorize the search for flat peaks in find_peaks](https://github.com/MIT-LCP/wfdb-python/pull/1035) · [notes](prs/MIT-LCP/wfdb-python/1035/README.md) |
+| 2026-12-24 | MIT-LCP/wfdb-python | performance | merged | [Vectorize the averaging loop in sigavg](https://github.com/MIT-LCP/wfdb-python/pull/1034) · [notes](prs/MIT-LCP/wfdb-python/1034/README.md) |
+| 2026-12-24 | MIT-LCP/wfdb-python | performance | merged | [Look up header field specs in dictionaries](https://github.com/MIT-LCP/wfdb-python/pull/1033) · [notes](prs/MIT-LCP/wfdb-python/1033/README.md) |
 | 2026-12-24 | RDFLib/rdflib | performance | open | [perf: build RDF/XML XMLLiterals once instead of once per child](https://github.com/RDFLib/rdflib/pull/3938) · [notes](prs/RDFLib/rdflib/3938/README.md) |
 | 2026-12-24 | RDFLib/rdflib | performance | open | [perf: read long N-Triples and N-Quads lines in linear time](https://github.com/RDFLib/rdflib/pull/3937) · [notes](prs/RDFLib/rdflib/3937/README.md) |
 | 2026-12-24 | openfga/openfga | performance | open | [fix(postgres): read by a list of users unprepared to avoid a slow generic plan](https://github.com/openfga/openfga/pull/3513) · [notes](prs/openfga/openfga/3513/README.md) |
-| 2026-12-24 | srod/node-minify | performance | open | [perf(jsonminify): replace jsonminify with a linear-time minifier](https://github.com/srod/node-minify/pull/3027) · [notes](prs/srod/node-minify/3027/README.md) |
-| 2026-12-24 | MIT-LCP/wfdb-python | bug | open | [Skip every unused channel when reading .tff headers](https://github.com/MIT-LCP/wfdb-python/pull/1032) · [notes](prs/MIT-LCP/wfdb-python/1032/README.md) |
-| 2026-12-24 | MIT-LCP/wfdb-python | bug | open | [Fit the physical range in the EDF header fields](https://github.com/MIT-LCP/wfdb-python/pull/1031) · [notes](prs/MIT-LCP/wfdb-python/1031/README.md) |
+| 2026-12-24 | srod/node-minify | performance | merged | [perf(jsonminify): replace jsonminify with a linear-time minifier](https://github.com/srod/node-minify/pull/3027) · [notes](prs/srod/node-minify/3027/README.md) |
+| 2026-12-24 | MIT-LCP/wfdb-python | bug | merged | [Skip every unused channel when reading .tff headers](https://github.com/MIT-LCP/wfdb-python/pull/1032) · [notes](prs/MIT-LCP/wfdb-python/1032/README.md) |
+| 2026-12-24 | MIT-LCP/wfdb-python | bug | merged | [Fit the physical range in the EDF header fields](https://github.com/MIT-LCP/wfdb-python/pull/1031) · [notes](prs/MIT-LCP/wfdb-python/1031/README.md) |
 | 2026-12-24 | RubyMoney/monetize | bug | open | [Parse amounts with a Unicode minus sign as negative](https://github.com/RubyMoney/monetize/pull/206) · [notes](prs/RubyMoney/monetize/206/README.md) |
 | 2026-12-24 | repowise-dev/repowise | bug | open | [fix(ingestion): resolve imports of a package that is the repository root](https://github.com/repowise-dev/repowise/pull/8208) · [notes](prs/repowise-dev/repowise/8208/README.md) |
 | 2026-12-24 | dhatim/fastexcel | bug | open | [Fix reading formats without a styles part or with differential formats](https://github.com/dhatim/fastexcel/pull/671) · [notes](prs/dhatim/fastexcel/671/README.md) |
@@ -33,7 +33,7 @@ By type: bug 113, performance 86, feature 24, test 15, docs 8, ci-build 3, refac
 | 2026-12-22 | jj-vcs/jj | performance | open | [diff: find unchanged lines in O(n log n) time](https://github.com/jj-vcs/jj/pull/11000) · [notes](prs/jj-vcs/jj/11000/README.md) |
 | 2026-12-21 | danbooru/danbooru | bug | open | [Fix #7205: Banning or unbanning an artist edits every post during the request, inside one transaction](https://github.com/danbooru/danbooru/pull/7370) · [notes](prs/danbooru/danbooru/7370/README.md) |
 | 2026-12-21 | danbooru/danbooru | performance | open | [Fix #7213: Every API request writes to the API key's row twice](https://github.com/danbooru/danbooru/pull/7369) · [notes](prs/danbooru/danbooru/7369/README.md) |
-| 2026-12-21 | ical4j/ical4j | bug | open | [fix: apply BYDAY offsets that limit BYMONTHDAY or BYYEARDAY](https://github.com/ical4j/ical4j/pull/1033) · [notes](prs/ical4j/ical4j/1033/README.md) |
+| 2026-12-21 | ical4j/ical4j | bug | merged | [fix: apply BYDAY offsets that limit BYMONTHDAY or BYYEARDAY](https://github.com/ical4j/ical4j/pull/1033) · [notes](prs/ical4j/ical4j/1033/README.md) |
 | 2026-12-21 | Zaneham/Booth | bug | open | [triton: a reassigned tile replaces the old one](https://github.com/Zaneham/Booth/pull/243) · [notes](prs/Zaneham/Booth/243/README.md) |
 | 2026-12-21 | ical4j/ical4j | bug | open | [fix: find distant BYMONTHDAY and BYYEARDAY dates in sub-daily rules](https://github.com/ical4j/ical4j/pull/1031) · [notes](prs/ical4j/ical4j/1031/README.md) |
 | 2026-12-21 | erlang/otp | bug | open | [asn1: Fix decoding of binary encoded REALs](https://github.com/erlang/otp/pull/12478) · [notes](prs/erlang/otp/12478/README.md) |
@@ -43,7 +43,7 @@ By type: bug 113, performance 86, feature 24, test 15, docs 8, ci-build 3, refac
 | 2026-12-21 | johnkerl/miller | bug | open | [Keep the original text of dates and timestamps in YAML input](https://github.com/johnkerl/miller/pull/2460) · [notes](prs/johnkerl/miller/2460/README.md) |
 | 2026-12-22 | johnkerl/miller | bug | open | [`mlr step`: keep records in groups shorter than the `shift_lead` or `slwin` look-ahead](https://github.com/johnkerl/miller/pull/2458) · [notes](prs/johnkerl/miller/2458/README.md) |
 | 2026-12-19 | http-kit/http-kit | bug | open | [[fix] [#595] Stream lazy seq response bodies](https://github.com/http-kit/http-kit/pull/623) · [notes](prs/http-kit/http-kit/623/README.md) |
-| 2026-12-19 | olekukonko/tablewriter | bug | open | [fix(renderer): keep multi-line body cells in one row for HTML and Markdown](https://github.com/olekukonko/tablewriter/pull/419) · [notes](prs/olekukonko/tablewriter/419/README.md) |
+| 2026-12-19 | olekukonko/tablewriter | bug | merged | [fix(renderer): keep multi-line body cells in one row for HTML and Markdown](https://github.com/olekukonko/tablewriter/pull/419) · [notes](prs/olekukonko/tablewriter/419/README.md) |
 | 2026-12-11 | medialab/xan | performance | closed-unmerged | [Improving performance of xan from -f=json](https://github.com/medialab/xan/pull/1282) · [notes](prs/medialab/xan/1282/README.md) |
 | 2026-12-11 | libssh2/libssh2 | performance | open | [transport: decrypt each packet chunk in one crypt() call](https://github.com/libssh2/libssh2/pull/2761) · [notes](prs/libssh2/libssh2/2761/README.md) |
 | 2026-12-11 | Python-Markdown/markdown | performance | merged | [Fix quadratic time for inline tails in a paragraph with many elements](https://github.com/Python-Markdown/markdown/pull/1742) · [notes](prs/Python-Markdown/markdown/1742/README.md) |
@@ -78,8 +78,8 @@ By type: bug 113, performance 86, feature 24, test 15, docs 8, ci-build 3, refac
 | 2026-11-22 | prospector-dev/prospector | feature | merged | [Support profiles in the `[tool.prospector]` table of pyproject.toml](https://github.com/prospector-dev/prospector/pull/866) · [notes](prs/prospector-dev/prospector/866/README.md) |
 | 2026-11-22 | zoolutions/sidekiq-unique-jobs | bug | open | [fix(lock): score until_expired digests in seconds, not milliseconds](https://github.com/zoolutions/sidekiq-unique-jobs/pull/1041) · [notes](prs/zoolutions/sidekiq-unique-jobs/1041/README.md) |
 | 2026-11-22 | craffel/pretty-midi | performance | open | [Store tick-to-time mapping per tempo segment instead of per tick](https://github.com/craffel/pretty-midi/pull/275) · [notes](prs/craffel/pretty-midi/275/README.md) |
-| 2026-11-22 | json5/json5 | performance | open | [perf: read plain string runs as one slice in parse](https://github.com/json5/json5/pull/425) · [notes](prs/json5/json5/425/README.md) |
-| 2026-11-22 | Keats/tera | performance | open | [perf: avoid materializing contiguous string slices](https://github.com/Keats/tera/pull/1067) · [notes](prs/Keats/tera/1067/README.md) |
+| 2026-11-22 | json5/json5 | performance | closed-unmerged | [perf: read plain string runs as one slice in parse](https://github.com/json5/json5/pull/425) · [notes](prs/json5/json5/425/README.md) |
+| 2026-11-22 | Keats/tera | performance | closed-unmerged | [perf: avoid materializing contiguous string slices](https://github.com/Keats/tera/pull/1067) · [notes](prs/Keats/tera/1067/README.md) |
 | 2026-11-22 | expr-lang/expr | performance | merged | [perf(builtin): avoid quadratic string scans in uniq](https://github.com/expr-lang/expr/pull/1007) · [notes](prs/expr-lang/expr/1007/README.md) |
 | 2026-11-22 | alecthomas/chroma | performance | closed-unmerged | [perf(html): stream tokens line by line instead of materialising all lines](https://github.com/alecthomas/chroma/pull/1528) · [notes](prs/alecthomas/chroma/1528/README.md) |
 | 2026-11-21 | gonum/gonum | other | open | [A+C: add Bharat Kaurav](https://github.com/gonum/gonum/pull/2142) · [notes](prs/gonum/gonum/2142/README.md) |
@@ -119,7 +119,7 @@ By type: bug 113, performance 86, feature 24, test 15, docs 8, ci-build 3, refac
 | 2026-11-07 | craffel/pretty-midi | performance | merged | [Avoid quadratic distance matrix in pitch class transition matrix](https://github.com/craffel/pretty-midi/pull/271) · [notes](prs/craffel/pretty-midi/271/README.md) |
 | 2026-11-07 | jqlang/jq | performance | merged | [Implement join/1 for arrays in C](https://github.com/jqlang/jq/pull/3720) · [notes](prs/jqlang/jq/3720/README.md) |
 | 2026-11-07 | mitsuhiko/minijinja | performance | merged | [Speed up the title filter and string concatenation](https://github.com/mitsuhiko/minijinja/pull/1016) · [notes](prs/mitsuhiko/minijinja/1016/README.md) |
-| 2026-11-07 | gin-gonic/gin | performance | open | [perf(logger): build default log line without fmt.Sprintf](https://github.com/gin-gonic/gin/pull/4925) · [notes](prs/gin-gonic/gin/4925/README.md) |
+| 2026-11-07 | gin-gonic/gin | performance | merged | [perf(logger): build default log line without fmt.Sprintf](https://github.com/gin-gonic/gin/pull/4925) · [notes](prs/gin-gonic/gin/4925/README.md) |
 | 2026-11-06 | unicode-rs/unicode-segmentation | performance | merged | [Add an ASCII fast path to Graphemes::next](https://github.com/unicode-rs/unicode-segmentation/pull/191) · [notes](prs/unicode-rs/unicode-segmentation/191/README.md) |
 | 2026-11-06 | jedib0t/go-pretty | performance | closed-unmerged | [text: skip escape code parsing when only measuring or trimming](https://github.com/jedib0t/go-pretty/pull/448) · [notes](prs/jedib0t/go-pretty/448/README.md) |
 | 2026-11-06 | charmbracelet/bubbles | performance | open | [perf(viewport): cache line widths for soft wrapping](https://github.com/charmbracelet/bubbles/pull/1083) · [notes](prs/charmbracelet/bubbles/1083/README.md) |

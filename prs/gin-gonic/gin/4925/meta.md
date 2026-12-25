@@ -3,9 +3,9 @@
 - **Repo:** gin-gonic/gin (89593★)
 - **PR:** https://github.com/gin-gonic/gin/pull/4925
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-11-07
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-24
 - **Issue:** -
 - **Diff:** +93 -9 in 2 files
 - **Languages:** Go

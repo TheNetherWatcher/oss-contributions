@@ -3,9 +3,9 @@
 - **Repo:** ical4j/ical4j (846★)
 - **PR:** https://github.com/ical4j/ical4j/pull/1033
 - **Type:** bug
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-12-21
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-22
 - **Issue:** ical4j/ical4j#1032
 - **Diff:** +64 -1 in 3 files
 - **Languages:** Java, Groovy

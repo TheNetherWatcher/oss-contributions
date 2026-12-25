@@ -3,9 +3,9 @@
 - **Repo:** srod/node-minify (521★)
 - **PR:** https://github.com/srod/node-minify/pull/3027
 - **Type:** performance
-- **Status:** open
+- **Status:** merged
 - **Opened:** 2026-12-24
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-24
 - **Issue:** #3011
 - **Diff:** +107 -56 in 8 files
 - **Languages:** TypeScript

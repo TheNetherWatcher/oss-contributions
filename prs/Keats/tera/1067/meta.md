@@ -3,9 +3,9 @@
 - **Repo:** Keats/tera (4353★)
 - **PR:** https://github.com/Keats/tera/pull/1067
 - **Type:** performance
-- **Status:** open
+- **Status:** closed-unmerged
 - **Opened:** 2026-11-22
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-22
 - **Issue:** -
 - **Diff:** +88 -0 in 2 files
 - **Languages:** Rust

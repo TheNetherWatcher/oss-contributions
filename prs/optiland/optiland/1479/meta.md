@@ -3,9 +3,9 @@
 - **Repo:** optiland/optiland (1180★)
 - **PR:** https://github.com/optiland/optiland/pull/1479
 - **Type:** feature
-- **Status:** open
+- **Status:** closed-unmerged
 - **Opened:** 2026-12-24
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-24
 - **Issue:** #940
 - **Diff:** +278 -10 in 8 files
 - **Languages:** Python

@@ -3,9 +3,9 @@
 - **Repo:** json5/json5 (7184★)
 - **PR:** https://github.com/json5/json5/pull/425
 - **Type:** performance
-- **Status:** open
+- **Status:** closed-unmerged
 - **Opened:** 2026-11-22
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-24
 - **Issue:** -
 - **Diff:** +36 -1 in 2 files
 - **Languages:** JavaScript,Markdown

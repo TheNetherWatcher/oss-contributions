@@ -3,9 +3,9 @@
 - **Repo:** avahi/avahi (1590★)
 - **PR:** https://github.com/avahi/avahi/pull/1046
 - **Type:** performance
-- **Status:** open
+- **Status:** closed-unmerged
 - **Opened:** 2026-12-24
-- **Closed/merged:** -
+- **Closed/merged:** 2026-12-24
 - **Issue:** #1044
 - **Diff:** +48 -10 in 2 files
 - **Languages:** C
