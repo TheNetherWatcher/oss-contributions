@@ -2,12 +2,13 @@
 
 Pull requests I've opened in public open-source projects. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**285 PRs** across **167 repos** — 151 merged, 97 open, 37 closed-unmerged
+**286 PRs** across **168 repos** — 151 merged, 98 open, 37 closed-unmerged
 
 By type: bug 128, performance 95, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-25 | lfortran/lfortran | perf | open | [fix: make compile time linear in the number of warnings](https://github.com/lfortran/lfortran/pull/22068) · [notes](prs/lfortran/lfortran/22068/README.md) |
 | 2026-12-25 | drewnoakes/metadata-extractor | bug | open | [Fix bitrates and frame sizes of MPEG-2 audio in Mp3Reader](https://github.com/drewnoakes/metadata-extractor/pull/792) · [notes](prs/drewnoakes/metadata-extractor/792/README.md) |
 | 2026-12-25 | opengrep/opengrep | bug | open | [rules: an unknown option is skipped with a warning](https://github.com/opengrep/opengrep/pull/1032) · [notes](prs/opengrep/opengrep/1032/README.md) |
 | 2026-12-25 | carp-lang/Carp | bug | open | [fix(memory): keep errors and deleters inside array literals](https://github.com/carp-lang/Carp/pull/1639) · [notes](prs/carp-lang/Carp/1639/README.md) |
