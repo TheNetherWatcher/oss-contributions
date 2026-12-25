@@ -2,12 +2,13 @@
 
 Pull requests I've opened in public open-source projects. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**276 PRs** across **159 repos** — 151 merged, 88 open, 37 closed-unmerged
+**277 PRs** across **160 repos** — 151 merged, 89 open, 37 closed-unmerged
 
-By type: bug 121, performance 93, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 121, performance 94, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2026-12-25 | J-F-Liu/lopdf | performance | open | [perf: delete outlines with one traversal of the document](https://github.com/J-F-Liu/lopdf/pull/739) · [notes](prs/J-F-Liu/lopdf/739/README.md) |
 | 2026-12-25 | getkin/kin-openapi | performance | open | [openapi3: validate shared schemas once per document](https://github.com/getkin/kin-openapi/pull/1539) · [notes](prs/getkin/kin-openapi/1539/README.md) |
 | 2026-12-25 | caxlsx/caxlsx | bug | open | [Fix row_style for rows shorter than the longest one, and speed it up](https://github.com/caxlsx/caxlsx/pull/567) · [notes](prs/caxlsx/caxlsx/567/README.md) |
 | 2026-12-25 | antchfx/xpath | performance | open | [Fix quadratic sorting of nodes in document order](https://github.com/antchfx/xpath/pull/217) · [notes](prs/antchfx/xpath/217/README.md) |
