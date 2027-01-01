@@ -2,12 +2,13 @@
 
 Pull requests I've opened in public open-source projects. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**297 PRs** across **178 repos** — 151 merged, 109 open, 37 closed-unmerged
+**298 PRs** across **179 repos** — 151 merged, 110 open, 37 closed-unmerged
 
-By type: bug 131, performance 100, feature 26, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 132, performance 100, feature 26, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2027-01-01 | a5c-ai/babysitter | bug | open | [fix(hooks-adapter): do not crash when a handler exits before reading the event](https://github.com/a5c-ai/babysitter/pull/2138) · [notes](prs/a5c-ai/babysitter/2138/README.md) |
 | 2027-01-01 | Turfjs/turf | performance | open | [@turf/line-chunk: make chunking linear in the number of chunks](https://github.com/Turfjs/turf/pull/3294) · [notes](prs/Turfjs/turf/3294/README.md) |
 | 2027-01-01 | ytti/oxidized | performance | open | [ssh: fix timeouts with large configurations](https://github.com/ytti/oxidized/pull/4045) · [notes](prs/ytti/oxidized/4045/README.md) |
 | 2027-01-01 | softwaremill/elasticmq | performance | open | [Make FIFO deduplication history linear in the number of messages](https://github.com/softwaremill/elasticmq/pull/1321) · [notes](prs/softwaremill/elasticmq/1321/README.md) |
