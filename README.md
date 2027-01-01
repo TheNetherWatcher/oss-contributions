@@ -2,12 +2,13 @@
 
 Pull requests I've opened in public open-source projects. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**289 PRs** across **171 repos** — 151 merged, 101 open, 37 closed-unmerged
+**290 PRs** across **171 repos** — 151 merged, 102 open, 37 closed-unmerged
 
-By type: bug 129, performance 95, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 130, performance 95, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2027-01-01 | haraldk/TwelveMonkeys | bug | open | [WebP: Fix subsampling of lossy images](https://github.com/haraldk/TwelveMonkeys/pull/1460) · [notes](prs/haraldk/TwelveMonkeys/1460/README.md) |
 | 2027-01-01 | haraldk/TwelveMonkeys | bug | open | [TGA: Fix source region and subsampling](https://github.com/haraldk/TwelveMonkeys/pull/1459) · [notes](prs/haraldk/TwelveMonkeys/1459/README.md) |
 | 2026-12-26 | unicode-org/icu4x | perf | open | [Do not validate the whole transliterator buffer in as_str() in debug builds](https://github.com/unicode-org/icu4x/pull/9077) · [notes](prs/unicode-org/icu4x/9077/README.md) |
 | 2026-12-26 | storytold/designcraft | perf | open | [Compose: a resized frame composes the story only from the text that reaches it](https://github.com/storytold/designcraft/pull/5058) · [notes](prs/storytold/designcraft/5058/README.md) |
