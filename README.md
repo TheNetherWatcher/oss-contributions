@@ -2,12 +2,13 @@
 
 Pull requests I've opened in public open-source projects. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**299 PRs** across **179 repos** — 151 merged, 111 open, 37 closed-unmerged
+**300 PRs** across **180 repos** — 151 merged, 112 open, 37 closed-unmerged
 
-By type: bug 133, performance 100, feature 26, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 133, performance 101, feature 26, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2027-01-01 | py-pdf/fpdf2 | performance | open | [Make unbreakable() and offset_rendering() faster in long documents](https://github.com/py-pdf/fpdf2/pull/2524) · [notes](prs/py-pdf/fpdf2/2524/README.md) |
 | 2027-01-01 | a5c-ai/babysitter | bug | open | [fix(sdk): session:associate --force updates run_dir with run_id](https://github.com/a5c-ai/babysitter/pull/2139) · [notes](prs/a5c-ai/babysitter/2139/README.md) |
 | 2027-01-01 | a5c-ai/babysitter | bug | open | [fix(hooks-adapter): do not crash when a handler exits before reading the event](https://github.com/a5c-ai/babysitter/pull/2138) · [notes](prs/a5c-ai/babysitter/2138/README.md) |
 | 2027-01-01 | Turfjs/turf | performance | open | [@turf/line-chunk: make chunking linear in the number of chunks](https://github.com/Turfjs/turf/pull/3294) · [notes](prs/Turfjs/turf/3294/README.md) |
