@@ -2,12 +2,13 @@
 
 Pull requests I've opened in public open-source projects. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**291 PRs** across **172 repos** — 151 merged, 103 open, 37 closed-unmerged
+**292 PRs** across **173 repos** — 151 merged, 104 open, 37 closed-unmerged
 
-By type: bug 131, performance 95, feature 25, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 131, performance 95, feature 26, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2027-01-01 | Budibase/budibase | feature | open | [Allow duplicating a view](https://github.com/Budibase/budibase/pull/20417) · [notes](prs/Budibase/budibase/20417/README.md) |
 | 2027-01-01 | paulmach/orb | bug | open | [encoding/wkt: fix panic on a lone opening bracket](https://github.com/paulmach/orb/pull/229) · [notes](prs/paulmach/orb/229/README.md) |
 | 2027-01-01 | haraldk/TwelveMonkeys | bug | open | [WebP: Fix subsampling of lossy images](https://github.com/haraldk/TwelveMonkeys/pull/1460) · [notes](prs/haraldk/TwelveMonkeys/1460/README.md) |
 | 2027-01-01 | haraldk/TwelveMonkeys | bug | open | [TGA: Fix source region and subsampling](https://github.com/haraldk/TwelveMonkeys/pull/1459) · [notes](prs/haraldk/TwelveMonkeys/1459/README.md) |
