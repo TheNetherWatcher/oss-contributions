@@ -2,12 +2,13 @@
 
 Pull requests I've opened in public open-source projects. Each PR has a folder `prs/<owner>/<repo>/<number>/` with a `README.md` (what we did, how we caught it, why this fix) and `meta.md` (fields).
 
-**293 PRs** across **174 repos** — 151 merged, 105 open, 37 closed-unmerged
+**294 PRs** across **175 repos** — 151 merged, 106 open, 37 closed-unmerged
 
-By type: bug 131, performance 96, feature 26, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
+By type: bug 131, performance 97, feature 26, test 15, docs 8, ci-build 3, refactor 3, dead-code 3, other 2, security 2, deps 1
 
 | Date | Repo | Type | Status | PR |
 |---|---|---|---|---|
+| 2027-01-01 | abey79/vpype | performance | open | [Speed up linemerge when many lines share an endpoint](https://github.com/abey79/vpype/pull/945) · [notes](prs/abey79/vpype/945/README.md) |
 | 2027-01-01 | jgrapht/jgrapht | performance | open | [Make Coreness run in linear time](https://github.com/jgrapht/jgrapht/pull/1454) · [notes](prs/jgrapht/jgrapht/1454/README.md) |
 | 2027-01-01 | Budibase/budibase | feature | open | [Allow duplicating a view](https://github.com/Budibase/budibase/pull/20417) · [notes](prs/Budibase/budibase/20417/README.md) |
 | 2027-01-01 | paulmach/orb | bug | open | [encoding/wkt: fix panic on a lone opening bracket](https://github.com/paulmach/orb/pull/229) · [notes](prs/paulmach/orb/229/README.md) |
